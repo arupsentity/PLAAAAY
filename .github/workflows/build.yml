@@ -27,3 +27,20 @@ jobs:
         run: npm run build
         env:
           VITE_SITE_URL: https://plaaaay.online
+      - name: Verify publishable files are at the output root
+        run: |
+          test -s dist/index.html
+          test -s dist/robots.txt
+          test -s dist/sitemap.xml
+          test -s dist/llms.txt
+          test -s dist/llms-full.txt
+          test -s dist/.htaccess
+          echo "All required files exist directly inside dist/"
+          ls -lh dist/robots.txt dist/sitemap.xml dist/llms.txt dist/llms-full.txt dist/.htaccess
+      - name: Upload complete static website
+        uses: actions/upload-artifact@v4
+        with:
+          name: plaaaay-static-site
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
