@@ -1,11 +1,10 @@
 /**
  * Site-wide settings.
  *
- * SITE_URL: the production origin used for canonical URLs, sitemap, structured data and llms.txt.
- * It is a PLACEHOLDER until the real domain is confirmed — set VITE_SITE_URL at build time, e.g.
- *   VITE_SITE_URL=https://www.your-domain.com npm run build
+ * SITE_URL is the canonical production origin used for canonical URLs, sitemap,
+ * structured data and AI-readable discovery files. Override only for previews.
  */
-export const SITE_URL: string = (import.meta.env.VITE_SITE_URL || 'https://www.plaaaay.com').replace(/\/+$/, '');
+export const SITE_URL: string = (import.meta.env.VITE_SITE_URL || 'https://plaaaay.online').replace(/\/+$/, '');
 
 export const SITE = {
   name: 'PLAAAAY',
@@ -15,7 +14,7 @@ export const SITE = {
   locale: 'en_GB',
   lang: 'en-GB',
   themeColor: '#17133A',
-  /** Contact address for the About/Privacy pages. PLACEHOLDER — replace before launch. */
+  /** Replace with a monitored contact address before AdSense application. */
   contactEmail: 'hello@example.com',
   launchDate: '2026-12-01',
 };
