@@ -9,7 +9,7 @@
     "build:client": "vite build",
     "build:server": "vite build --ssr src/entry-server.tsx --outDir dist-ssr",
     "prerender": "node scripts/prerender.mjs",
-    "build": "npm run typecheck && npm run build:client && npm run build:server && npm run prerender",
+    "build": "npm run typecheck && npm run build:client && npm run build:server && npm run prerender && npm run validate",
     "brand": "tsx scripts/export-brand.ts",
     "validate": "node scripts/validate-dist.mjs",
     "preview": "vite preview --port 4173"
