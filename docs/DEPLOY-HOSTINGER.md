@@ -1,23 +1,71 @@
-# Deploying to Hostinger (static hosting)
+# Deploying PLAAAAY to Hostinger
 
-The production site is a folder of static files. No Node.js process, database or API is needed on the server.
+PLAAAAY is a static website. It does not need a Node.js server, database, or API at runtime. Node.js is only needed during deployment to build the static website.
 
-1. **Build locally** (Node 18+):
-   ```
-   npm ci
-   VITE_SITE_URL=https://plaaaay.online npm run build
-   npm run validate
-   ```
-   PowerShell:
-   ```powershell
-   $env:VITE_SITE_URL="https://plaaaay.online"
-   npm run build
-   npm run validate
-   ```
-2. **Upload** the *contents* of `dist/` (not the folder itself) into `public_html/` with Hostinger File Manager (upload a zip, then Extract) or FTP. Make sure the hidden file `.htaccess` is included.
-3. **Enable SSL** in hPanel (free SSL). The `.htaccess` redirects HTTP to HTTPS and redirects `www.plaaaay.online` to `plaaaay.online`.
-4. The canonical host is **https://plaaaay.online**. Do not build with a www URL.
-5. Check: `https://plaaaay.online/robots.txt`, `/sitemap.xml`, `/llms.txt`, a game page, and a nonsense URL (should show the PLAAAAY 404 page with HTTP 404).
+## Option A: Hostinger GitHub-connected Node.js deployment (recommended)
+
+If the website is connected to GitHub through Hostinger's **Node.js web app / Import Git repository** flow, use these settings:
+
+| Setting | Value |
+|---|---|
+| Repository | `arupsentity/PLAAAAY` |
+| Branch | `main` |
+| Root directory | `./` (repository root) |
+| Runtime | Node.js |
+| Build Node version | Node.js 22 (Node.js 20+ is supported) |
+| Package manager | `npm` |
+| Build command | `npm run build` |
+| Output directory | `dist` |
+| Environment variable | `VITE_SITE_URL=https://plaaaay.online` |
+
+The build command runs typechecking, builds the browser files, creates the server-rendered route bundle, prerenders every page, generates the SEO/AI discovery files, and runs the integrity validator.
+
+**Important:** Hostinger must publish the contents of `dist/` as the website root. Do not set the output directory to the repository root, `public`, or `dist/dist`. The generated files must be at the root of the published output:
+- `/sitemap.xml`
+- `/robots.txt`
+- `/llms.txt`
+- `/llms-full.txt`
+- `/.htaccess`
+
+After saving the settings, start a fresh deployment and wait for its build status to show successful. A GitHub push triggers a new deployment when Hostinger auto-deployment is enabled.
+
+## Option B: Traditional static hosting / Advanced → Git
+
+The older Hostinger **Advanced → Git** integration deploys repository files; it does not run the Node.js/Vite build command. It is not sufficient by itself for this project because the SEO discovery files and page HTML are generated during the build.
+
+For this method, build the project first and upload the **contents** of `dist/` into `public_html/`. Do not upload the `dist` folder as a nested directory.
+
+Build locally from the repository root:
+
+```bash
+npm ci
+npm run build
+```
+
+PowerShell:
+
+```powershell
+npm ci
+$env:VITE_SITE_URL="https://plaaaay.online"
+npm run build
+```
+
+Then upload the contents of `dist/` to `public_html/` using Hostinger File Manager or FTP. Include the hidden `.htaccess` file.
+
+## After deployment: verify these URLs
+
+Open each URL in a browser and confirm it returns its file rather than a 404 page:
+
+- https://plaaaay.online/robots.txt
+- https://plaaaay.online/sitemap.xml
+- https://plaaaay.online/llms.txt
+- https://plaaaay.online/llms-full.txt
+
+Also check the homepage, one game page, and a nonsense URL (the latter should show the PLAAAAY 404 page).
+
+## SSL and canonical domain
+
+Enable SSL in hPanel. The included `.htaccess` redirects HTTP to HTTPS and `www.plaaaay.online` to the canonical non-www host. The canonical origin is **https://plaaaay.online**. Do not build with a www URL.
 
 ## Google Search Console
 
@@ -33,12 +81,11 @@ Analytics is optional and disabled until a real measurement ID is supplied. Crea
 
 ## What `.htaccess` does
 
-- `ErrorDocument 404 /404.html`, `DirectoryIndex index.html`, no directory listings, `DirectorySlash` (adds the trailing slash to page URLs).
+- `ErrorDocument 404 /404.html`, `DirectoryIndex index.html`, no directory listings, and `DirectorySlash`.
 - Redirects HTTP to HTTPS and www to the canonical non-www host.
-- Security headers: CSP, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, `X-Frame-Options`, COOP, HSTS.
-- Blocks hidden files (except `.well-known`) and `.map` files.
-- Long-term caching for hashed `/assets/*`, revalidation for HTML.
+- Adds security headers and blocks hidden files (except `.well-known`) and source maps.
+- Sets caching rules for build assets and HTML.
 
 ## Updating
 
-Rebuild and re-upload `dist/`. Old hashed asset files can be deleted from `public_html/assets` after a day.
+Push changes to `main` and let Hostinger redeploy. The build output is regenerated on every deployment. For traditional static hosting, rebuild and re-upload the contents of `dist/`.
