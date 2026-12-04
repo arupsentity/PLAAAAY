@@ -1,30 +1,58 @@
 # PLAAAAY
 
 **Play first. Ask questions later.**
-PLAAAAY (P-L-A-A-A-A-Y) is a static, frontend-only website of 100 original browser games. No backend, no database, no accounts, no paid APIs. It builds to plain HTML/CSS/JS that can be uploaded to any static host, including Hostinger `public_html`.
+
+PLAAAAY (P-L-A-A-A-A-Y) is a static, frontend-only website of 100 original browser games. No backend, no database, no accounts, no paid APIs. The production build is plain HTML/CSS/JS in `dist/`, ready for static hosting or Hostinger's GitHub-connected Node.js build deployment.
 
 ## Quick start
-```
-npm install
+
+```bash
+npm ci
 npm run dev          # local development at http://localhost:5173
-npm run build        # typecheck + client build + SSR bundle + static prerender → dist/
-npm run validate     # SEO/integrity checks on dist/
+npm run build        # typecheck + client build + SSR bundle + prerender + SEO validation → dist/
+npm run validate     # optional: rerun SEO/integrity checks on dist/
 npm run preview      # serve dist/ at http://localhost:4173
 npm run brand        # regenerate all logo SVG/PNG assets and icons
 ```
 
-## Configuration (all optional, set at build time)
+## Production deployment
+
+For `https://plaaaay.online`, set the build-time variable:
+
+```text
+VITE_SITE_URL=https://plaaaay.online
+```
+
+Hostinger GitHub-connected Node.js deployment settings:
+- Repository root: `./`
+- Branch: `main`
+- Runtime / build Node.js: Node.js 22 (Node.js 20+ is supported)
+- Package manager: `npm`
+- Build command: `npm run build`
+- Output directory: `dist`
+
+The build generates every static route and these discovery files directly in `dist/`:
+- `sitemap.xml`
+- `robots.txt`
+- `llms.txt`
+- `llms-full.txt`
+
+Hostinger must publish the **contents of `dist/`** as the website root. Do not publish the repository root or a nested `dist/` directory. See [docs/DEPLOY-HOSTINGER.md](docs/DEPLOY-HOSTINGER.md).
+
+## Configuration (all optional unless noted)
+
 | Variable | Purpose |
 |---|---|
-| `VITE_SITE_URL` | Production origin for canonicals, sitemap, JSON-LD, llms.txt. **Defaults to the placeholder `https://www.plaaaay.com` — set your real domain.** |
+| `VITE_SITE_URL` | Canonical production origin for canonicals, sitemap, JSON-LD and AI-readable discovery files. Defaults to `https://plaaaay.online`. |
 | `VITE_ADSENSE_CLIENT`, `VITE_AD_SLOT_*` | AdSense — see `docs/ADSENSE.md`. Off when empty. |
 | `VITE_AD_PLACEHOLDERS=1` | Show dashed ad placeholders for layout review (don't deploy). |
 | `VITE_GA_ID` / `VITE_GTM_ID` | Optional analytics — see `docs/ANALYTICS.md`. |
 | `ALLOW_AI_TRAINING=false` | Opt AI training crawlers out in robots.txt (search crawlers stay allowed). |
 
-Also replace the placeholder contact address in `src/config/site.ts` (`contactEmail`).
+The public contact address is configured in `src/config/site.ts`.
 
 ## Project structure
+
 ```
 brand/                 Logo concepts, final SVG/PNG exports, brand guide
 docs/                  Brand, AdSense, analytics, SEO/AEO/GEO, Hostinger deployment
@@ -51,8 +79,7 @@ src/
 ```
 
 ## Adding a game
+
 1. Create `src/games/defs/<slug>.tsx` exporting `defineGame({ Component, scoreOrder, content })`. The component starts on mount and calls `onFinish(result)` once.
 2. Add its `GameMeta` entry to the right `src/games/catalog/<category>.ts`.
-3. `npm run build && npm run validate` — the page, sitemap entry, llms.txt line and structured data are generated automatically.
-
-See `docs/DEPLOY-HOSTINGER.md` to publish.
+3. Push to `main`. The build typechecks, prerenders the page, regenerates the discovery files and validates the output.
