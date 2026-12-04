@@ -15,7 +15,7 @@ export const SITE = {
   lang: 'en-GB',
   themeColor: '#17133A',
   /** Replace with a monitored contact address before AdSense application. */
-  contactEmail: 'hello@example.com',
+  contactEmail: 'connect@ensual.in',
   launchDate: '2026-12-01',
 };
 
