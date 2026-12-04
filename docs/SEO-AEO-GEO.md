@@ -24,9 +24,10 @@ No ratings, review counts or player numbers are marked up — none exist, so non
 
 ## Technical files
 - `sitemap.xml` — every indexable URL with `lastmod`; generated from the same route list as the pages.
-- `robots.txt` — explicit groups per crawler (below) + `Sitemap:` line. Query-string URLs (`/*?`) are disallowed because they duplicate `/games/`.
+- `robots.txt` — explicit groups per crawler + `Sitemap:` line. Query-string URLs (`/*?`) are disallowed because they duplicate `/games/`.
 - `404.html` — real 404 status via `ErrorDocument 404` in `.htaccess`, `noindex`.
-- `llms.txt` — concise Markdown summary: what PLAAAAY is, key facts, categories, every game with one line, guides. `llms-full.txt` — complete rules/scoring for every game.
+- `llms.txt` — concise Markdown summary of PLAAAAY, key facts, categories, every game, and guides. `llms-full.txt` — complete rules/scoring for every game.
+- All four discovery files are generated into the production output directory `dist/` by `npm run build`.
 
 ## Crawler decisions (`scripts/prerender.mjs`)
 | Crawler | Operator / purpose | Decision |
@@ -49,6 +50,6 @@ No ratings, review counts or player numbers are marked up — none exist, so non
 Nothing here can guarantee rankings, indexing or AI citations — it provides the technical foundation.
 
 ## After launch
-1. Set the real domain: `VITE_SITE_URL=https://www.yourdomain.com npm run build`.
-2. Submit `sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+1. Confirm the canonical origin is `https://plaaaay.online` and rebuild if the domain changes.
+2. Submit `https://plaaaay.online/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
 3. Use the Rich Results Test / Schema Markup Validator on a game page.
