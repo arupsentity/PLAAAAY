@@ -6,7 +6,6 @@ import { GUIDES, guidePath } from '../content/guides';
 import { GameGrid } from '../components/GameCard';
 import { CategoryCard } from '../components/CategoryCard';
 import { CardArt } from '../components/CardArt';
-import { AdSlot } from '../components/AdSlot';
 import { RandomGameLink } from '../components/Header';
 import { Icon } from '../components/Icon';
 import { getRecent } from '../lib/storage';
@@ -105,8 +104,6 @@ export function Home() {
         <Section id="h-popular" title="Popular picks" sub="Familiar formats everybody knows how to play, rebuilt with original designs.">
           <GameGrid games={popularGames().slice(0, 8)} />
         </Section>
-
-        <AdSlot placement="homeMid" />
 
         <Section id="h-new" title="Fresh on PLAAAAY" sub="The latest additions to the catalogue.">
           <GameGrid games={newestGames().slice(0, 8)} />
