@@ -14,7 +14,7 @@ export function About() {
       <article className="prose prose-wide">
         <h1>About {SITE.name}</h1>
         <p className="lede">
-          {SITE.name} is a free browser games destination. Open a page, press Play, and you are in — no downloads, no app store, no account and no personal details.
+          {SITE.name} is a free browser games destination. Open a page, press Play, and you are in, no downloads, no app store, no account and no personal details.
         </p>
         <h2>What you will find here</h2>
         <p>
@@ -30,7 +30,7 @@ export function About() {
         <h2>How the games are made</h2>
         <p>
           Every game is built specifically for {SITE.name} using standard web technology. Puzzles and questions are generated fresh each time you play and are checked in code, so sliding puzzles are always solvable, maths answers are always correct, and multiple-choice
-          questions have exactly one right answer. Some games use familiar mechanics — snake, matching pairs, four in a row — but the designs, names and code are our own.
+          questions have exactly one right answer. Some games use familiar mechanics, snake, matching pairs, four in a row, but the designs, names and code are our own.
         </p>
         <h2>Your scores</h2>
         <p>
@@ -78,7 +78,7 @@ export function Privacy() {
         </p>
         <h2>Server logs</h2>
         <p>
-          Like almost every website, our hosting provider may automatically record technical information when pages are requested — such as IP address, browser type, the page requested and the time — for security and to keep the service running. We do not use these logs to
+          Like almost every website, our hosting provider may automatically record technical information when pages are requested, such as IP address, browser type, the page requested and the time, for security and to keep the service running. We do not use these logs to
           identify individual visitors.
         </p>
         <h2>Advertising</h2>
@@ -123,7 +123,7 @@ export function Terms() {
       <article className="prose prose-wide">
         <h1>Terms and Conditions</h1>
         <p className="g-updated">Last updated: {UPDATED}</p>
-        <p className="lede">By using {SITE.name} you agree to these terms. Please read them — they are short.</p>
+        <p className="lede">By using {SITE.name} you agree to these terms. Please read them, they are short.</p>
         <h2>Using the site</h2>
         <p>
           {SITE.name} provides free games that run in your web browser for personal, non-commercial entertainment. You may play as much as you like. Please do not attempt to disrupt the site, scrape it at a scale that affects other visitors, or use automated means to interact
