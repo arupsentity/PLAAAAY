@@ -52,7 +52,7 @@ export function Home() {
               Free games that start <span className="hl">the moment you tap.</span>
             </h1>
             <p className="hero-sub">
-              {GAMES.length} original browser games — brain teasers, puzzles, reflex tests, word games and arcade action. No downloads. No sign-up. Play first, ask questions later.
+              {GAMES.length} original browser games, brain teasers, puzzles, reflex tests, word games and arcade action. No downloads. No sign-up. Play first, ask questions later.
             </p>
             <div className="hero-cta">
               <Link to="/games/" className="btn btn-play btn-lg">
@@ -102,7 +102,7 @@ export function Home() {
           </div>
         </Section>
 
-        <Section id="h-popular" title="Popular picks" sub="Familiar formats everybody knows how to play — rebuilt with original designs.">
+        <Section id="h-popular" title="Popular picks" sub="Familiar formats everybody knows how to play, rebuilt with original designs.">
           <GameGrid games={popularGames().slice(0, 8)} />
         </Section>
 
