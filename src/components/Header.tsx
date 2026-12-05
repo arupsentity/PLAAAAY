@@ -55,10 +55,8 @@ export function Header() {
     setMenuOpen(false);
   }, [path]);
 
-  useEffect(() => {
-    document.body.classList.toggle('menu-open', menuOpen);
-  }, [menuOpen]);
-
+  // Keep the mobile panel independently scrollable. Locking body overflow
+  // here can trap touch scrolling on iOS Safari and make the menu feel frozen.
   return (
     <header className="site-header" ref={hdr}>
       <div className={`load-bar ${loading ? 'on' : ''}`} aria-hidden="true" />
