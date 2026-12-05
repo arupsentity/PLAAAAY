@@ -122,7 +122,7 @@ export function GameShell({ meta, def }: { meta: GameMeta; def: GameDef }) {
       await navigator.clipboard.writeText(`${text} ${url}`);
       setShareMsg('Link copied to clipboard');
     } catch {
-      setShareMsg('Could not share — copy the page address instead');
+      setShareMsg('Could not share, copy the page address instead');
     }
   };
 
