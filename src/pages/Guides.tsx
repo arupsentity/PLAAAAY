@@ -13,7 +13,7 @@ export function GuidesIndex() {
       <Breadcrumbs items={[['Home', '/'], ['Guides', null]]} />
       <header className="page-head">
         <h1>Game guides</h1>
-        <p className="lede">Short, practical guides that help you find the right game for the moment — and play it a little better.</p>
+        <p className="lede">Short, practical guides that help you find the right game for the moment, and play it a little better.</p>
       </header>
       <ul className="guide-list" role="list">
         {GUIDES.map((g) => (
