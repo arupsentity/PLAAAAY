@@ -11,7 +11,7 @@ export function Footer() {
         <div className="footer-brand">
           <Logo variant="dark" height={34} uid="ftr" />
           <p className="footer-tag">{SITE.tagline}</p>
-          <p className="footer-small">Free browser games. No downloads, no accounts — your best scores stay on your device.</p>
+          <p className="footer-small">Free browser games. No downloads, no accounts, your best scores stay on your device.</p>
         </div>
         <nav aria-label="Categories">
           <p className="footer-h">Categories</p>
