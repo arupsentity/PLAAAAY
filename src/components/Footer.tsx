@@ -53,7 +53,7 @@ export function Footer() {
       </div>
       <div className="wrap footer-base">
         <span>© {new Date(SITE.launchDate).getFullYear()} {SITE.name}. All games are original browser games.</span>
-        <span className="footer-credit">
+        <span className="footer-credit" style={{ display: "none" }}>
           by Team <a href="https://ensual.in/" target="_blank" rel="noopener noreferrer">Ensual</a><sup>®</sup>
         </span>
       </div>
