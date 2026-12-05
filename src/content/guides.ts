@@ -1,5 +1,5 @@
 /**
- * Supporting guides — curated, human-readable pages that help people choose a game.
+ * Supporting guides, curated, human-readable pages that help people choose a game.
  * Each section links to real games on the site. Keep the copy honest and practical.
  */
 export interface GuideSection {
@@ -24,7 +24,7 @@ export const GUIDES: Guide[] = [
     title: 'Free Brain Games to Play Online (No Download) | PLAAAAY',
     h1: 'Free brain games you can play online right now',
     description:
-      'A practical guide to free online brain games on PLAAAAY — attention, memory, maths and logic challenges that run in your browser with no download or sign-up.',
+      'A practical guide to free online brain games on PLAAAAY, attention, memory, maths and logic challenges that run in your browser with no download or sign-up.',
     summary: 'Attention, memory, maths and logic challenges sorted by what they ask of you.',
     updated: '2026-12-05',
     intro: [
@@ -35,7 +35,7 @@ export const GUIDES: Guide[] = [
       {
         heading: 'If you want to test your focus',
         body: [
-          'These games deliberately put two pieces of information in conflict — a word and its colour, an arrow and its neighbours — and reward you for responding to the right one. They are short and surprisingly tiring in a good way.',
+          'These games deliberately put two pieces of information in conflict, a word and its colour, an arrow and its neighbours, and reward you for responding to the right one. They are short and surprisingly tiring in a good way.',
         ],
         games: ['stroop-clash', 'flanker-arrows', 'rule-switch', 'n-back'],
       },
@@ -68,7 +68,7 @@ export const GUIDES: Guide[] = [
     h1: 'Memory games you can play in your browser',
     description:
       'Sequence, pairs, grid and number memory games that run instantly in any modern browser. How each one works and tips for improving your score.',
-    summary: 'Sequences, pairs, grids and numbers — with tips that actually help.',
+    summary: 'Sequences, pairs, grids and numbers, with tips that actually help.',
     updated: '2026-12-05',
     intro: [
       'Memory games are some of the simplest games to understand and some of the hardest to master. You see something, it disappears, and you have to give it back. Because they all work on short-term memory, a few techniques help across the board.',
@@ -85,7 +85,7 @@ export const GUIDES: Guide[] = [
       {
         heading: 'Spatial memory',
         body: [
-          'Spatial games ask where things were rather than what they were. Instead of memorising each square separately, look for the shape the lit squares make — a letter, an arrow, a diagonal.',
+          'Spatial games ask where things were rather than what they were. Instead of memorising each square separately, look for the shape the lit squares make, a letter, an arrow, a diagonal.',
         ],
         games: ['grid-recall', 'position-recall', 'hidden-numbers', 'pair-flip'],
       },
@@ -107,7 +107,7 @@ export const GUIDES: Guide[] = [
     summary: 'Pure speed, speed with a decision, and precise timing.',
     updated: '2026-12-05',
     intro: [
-      'Reaction games measure the gap between something happening on screen and you responding to it. That gap includes your eyes, your brain and your hand — but also your screen’s refresh rate, your browser and your input device.',
+      'Reaction games measure the gap between something happening on screen and you responding to it. That gap includes your eyes, your brain and your hand, but also your screen’s refresh rate, your browser and your input device.',
       'For a fair comparison, measure yourself on the same device and in similar conditions. Warm up with a couple of rounds first: almost everyone is slower on the very first attempt.',
     ],
     sections: [
@@ -121,7 +121,7 @@ export const GUIDES: Guide[] = [
       {
         heading: 'Reaction with a decision',
         body: [
-          'Choice reaction games add a decision — which side, which colour, tap or hold back. They are usually slower than pure reaction tests, and mistakes are part of the challenge.',
+          'Choice reaction games add a decision, which side, which colour, tap or hold back. They are usually slower than pure reaction tests, and mistakes are part of the challenge.',
         ],
         games: ['go-no-go', 'choice-reflex', 'whack-a-blob', 'edge-flash'],
       },
@@ -161,17 +161,17 @@ export const GUIDES: Guide[] = [
       },
       {
         heading: 'Number sense',
-        body: ['Judging size and quantity without calculating exactly — useful in everyday life more often than long division.'],
+        body: ['Judging size and quantity without calculating exactly, useful in everyday life more often than long division.'],
         games: ['estimate-it', 'bigger-value', 'prime-time', 'pie-compare'],
       },
     ],
   },
   {
     slug: 'games-without-downloads',
-    title: 'Fun Games Without Downloads — Play in Your Browser | PLAAAAY',
+    title: 'Fun Games Without Downloads | Play in Your Browser | PLAAAAY',
     h1: 'Fun games you can play without downloading anything',
     description:
-      'Play fun games instantly in your browser — no app store, no installation, no account. How browser games work on PLAAAAY and the best ones to start with.',
+      'Play fun games instantly in your browser, no app store, no installation, no account. How browser games work on PLAAAAY and the best ones to start with.',
     summary: 'Why browser games are instant, and the best ones to try first.',
     updated: '2026-12-05',
     intro: [
@@ -201,7 +201,7 @@ export const GUIDES: Guide[] = [
     title: 'Short Games for a Quick Break (1–3 Minutes) | PLAAAAY',
     h1: 'Short games for a quick break',
     description:
-      'Short browser games that take one to three minutes — ideal for a coffee break or a queue. Each has a clear timer so you know exactly how long it will take.',
+      'Short browser games that take one to three minutes, ideal for a coffee break or a queue. Each has a clear timer so you know exactly how long it will take.',
     summary: 'One-to-three-minute games with a clear end.',
     updated: '2026-12-05',
     intro: [
@@ -216,12 +216,12 @@ export const GUIDES: Guide[] = [
       },
       {
         heading: 'Two to three minutes',
-        body: ['A few rounds or a short puzzle — enough to feel like you have done something.'],
+        body: ['A few rounds or a short puzzle, enough to feel like you have done something.'],
         games: ['schulte-sprint', 'slide-15', 'code-crack', 'letter-builder', 'dice-five', 'peg-jump'],
       },
       {
         heading: 'One more go',
-        body: ['Games that end the moment you slip — which makes “just one more” very tempting.'],
+        body: ['Games that end the moment you slip, which makes “just one more” very tempting.'],
         games: ['higher-lower', 'echo-pads', 'stack-tower', 'snake-rush'],
       },
     ],
