@@ -54,7 +54,7 @@ export function CategoryPage({ slug }: { slug: CategorySlug }) {
                       {i < easiest.length - 2 ? ', ' : i === easiest.length - 2 ? ' or ' : ''}
                     </span>
                   ))}{' '}
-                  — they are the gentlest introduction in this category.
+                 , they are the gentlest introduction in this category.
                 </p>
               </>
             )}
@@ -62,7 +62,7 @@ export function CategoryPage({ slug }: { slug: CategorySlug }) {
             <ul>
               {games.map((g) => (
                 <li key={g.slug}>
-                  <Link to={gamePath(g.slug)}>{g.title}</Link> — {g.tagline}
+                  <Link to={gamePath(g.slug)}>{g.title}</Link>, {g.tagline}
                 </li>
               ))}
             </ul>
