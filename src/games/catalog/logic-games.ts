@@ -16,7 +16,7 @@ const games: GameMeta[] = [
     slug: 'four-in-a-row',
     title: 'Four in a Row',
     category: 'logic-games',
-    tagline: 'Drop discs into a seven-column grid and line up four before the computer does — across, down or diagonally.',
+    tagline: 'Drop discs into a seven-column grid and line up four before the computer does, across, down or diagonally.',
     difficulty: 'Hard',
     duration: '3–5 min',
     tags: ['strategy', 'vs-computer', 'classic'],
