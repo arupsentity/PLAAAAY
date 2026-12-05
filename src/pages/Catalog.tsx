@@ -15,7 +15,7 @@ export function Catalog() {
   const [cat, setCat] = useState<CategorySlug | ''>('');
   const [sort, setSort] = useState<Sort>('featured');
 
-  // Initialise from the URL (?q=…&cat=…) on the client — server renders the full list.
+  // Initialise from the URL (?q=…&cat=…) on the client; server renders the full list.
   useEffect(() => {
     const p = new URLSearchParams(search);
     setQ(p.get('q') ?? '');
