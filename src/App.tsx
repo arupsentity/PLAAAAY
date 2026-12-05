@@ -70,7 +70,7 @@ export function App() {
       </a>
       <Header />
       <main id="main">{page}</main>
-      {route.kind !== 'home' && <Footer />}
+      <Footer />
     </>
   );
 }
