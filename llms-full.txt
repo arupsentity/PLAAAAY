@@ -1,0 +1,1786 @@
+# PLAAAAY — full game reference
+
+> PLAAAAY is a free browser games destination: 100 quick, original games across brain, puzzle, reaction, memory, number, word, logic, arcade and casual categories. No downloads, no sign-up — just open and play.
+
+## Brain Games
+
+Brain games on PLAAAAY are short challenges that ask your attention to do something slightly awkward, ignore the word and name the colour, spot the one tile that is a shade off, decide whether a shape has been rotated or flipped.
+Most rounds last about a minute, which makes them easy to slot into a break. Because every round is randomly generated, you cannot memorise the answers: you get better by actually getting sharper and calmer under time pressure.
+These are games, not medical or IQ tests. Play them because they are satisfying, and use your saved best score as a friendly target for next time.
+
+### Colour Clash
+URL: https://plaaaay.online/games/stroop-clash/
+Category: Brain Games · Difficulty: Medium · Typical length: 1 min
+
+Colour Clash shows a colour name, such as BLUE, printed in an ink that may not match it. Your task is to ignore what the word says and answer with the colour of the ink.
+
+Some words match their ink and some do not, so you cannot settle into one habit. You have 60 seconds to answer as many as you can.
+
+How to play:
+1. Look at the word in the card.
+2. Work out the colour of the letters themselves, ignoring the meaning of the word.
+3. Tap the button with that colour name (or press 1–4 on a keyboard).
+4. A new word appears straight away. Keep going until the timer runs out.
+
+Controls: Tap or click a colour button. Keyboard: 1–4 pick the buttons from top left to bottom right.
+Scoring: Each correct answer adds one point and each wrong answer takes one away. Your score never drops below zero, and a higher score is better.
+
+### Hue Hunt
+URL: https://plaaaay.online/games/hue-hunt/
+Category: Brain Games · Difficulty: Medium · Typical length: 1 min
+
+Hue Hunt fills a grid with tiles of one colour, except for a single tile that is a touch lighter or darker. Find it and tap it to move to the next level.
+
+The grid starts at two by two and grows to eight by eight, while the difference between the shades gets smaller each time.
+
+How to play:
+1. Scan the grid for the tile whose shade does not match the rest.
+2. Tap it to clear the level; a new grid appears immediately.
+3. A wrong tap takes 3 seconds off the clock.
+4. Clear as many levels as you can in 60 seconds.
+
+Controls: Tap or click a tile.
+Scoring: Your score is the number of levels cleared before the timer runs out. Higher is better.
+
+### Mirror Mind
+URL: https://plaaaay.online/games/mirror-mind/
+Category: Brain Games · Difficulty: Hard · Typical length: 1 min
+
+Mirror Mind shows two block shapes side by side. The right-hand shape is always the left-hand one turned to a new angle, but sometimes it has also been flipped over like a reflection.
+
+Decide whether the pair is the same shape rotated, or a mirror image, and answer as many as you can in a minute.
+
+How to play:
+1. Study the left shape, then the right one.
+2. Picture turning the left shape in the flat plane of the screen (no flipping allowed).
+3. If it can line up exactly with the right shape, tap Same. If it only matches after flipping, tap Mirror.
+4. A new pair appears after every answer until the 60 seconds are up.
+
+Controls: Tap Same or Mirror. Keyboard: S or Left arrow for Same, M or Right arrow for Mirror.
+Scoring: You score one point per correct answer. Wrong answers do not cost points but are shown in your summary. Higher is better.
+
+### Dot Flash
+URL: https://plaaaay.online/games/dot-flash/
+Category: Brain Games · Difficulty: Medium · Typical length: 1–2 min
+
+Dot Flash scatters a handful of dots in a box for well under a second, then hides them. You choose how many there were from four close options.
+
+There are 12 rounds. The counts get larger and the flashes get shorter as you go, so later rounds push you from counting into estimating.
+
+How to play:
+1. Watch the cross in the middle of the box; the dots appear right after it.
+2. Take in the dots during the brief flash.
+3. Pick the number you saw from the four buttons (or press 1–4).
+4. The correct count is shown before the next round starts.
+
+Controls: Tap or click a number. Keyboard: 1–4 choose the options from left to right.
+Scoring: One point for each exact answer, out of 12. Higher is better.
+
+### Arrow Flanker
+URL: https://plaaaay.online/games/flanker-arrows/
+Category: Brain Games · Difficulty: Easy · Typical length: 1–2 min
+
+Arrow Flanker shows a row of five arrows. Only the one in the middle matters: say which way it points. The four arrows around it sometimes agree with it and sometimes point the opposite way.
+
+There are 40 quick trials, and your score rewards both accuracy and speed.
+
+How to play:
+1. Watch the cross in the card; the arrows appear after a short, random pause.
+2. Look only at the middle arrow.
+3. Press Left or Right to match its direction (or use the arrow keys).
+4. Answer within two seconds, or the trial counts as missed.
+
+Controls: Tap Left or Right. Keyboard: Left and Right arrow keys.
+Scoring: Score = correct answers × speed bonus × 10. The speed bonus is 1000 divided by your average time on correct answers in milliseconds, kept between 0.5 and 3. For example, 36 correct with a 500 ms average gives 36 × 2 × 10 = 720 points. Higher is better.
+
+### Number Hunt
+URL: https://plaaaay.online/games/schulte-sprint/
+Category: Brain Games · Difficulty: Easy · Typical length: 1 min
+
+Number Hunt scatters the numbers 1 to 25 across a five by five grid. Tap them in order, from 1 up to 25, as fast as you can.
+
+The clock starts the moment the grid appears and stops on your final tap. Numbers you have found fade out, so the board slowly clears as you go.
+
+How to play:
+1. Find the number 1 and tap it.
+2. Carry on with 2, 3, 4 and so on; the next target is always shown at the top.
+3. Tapping a number out of order flashes red and adds to your miss count, but does not stop the clock.
+4. Tap 25 to finish.
+
+Controls: Tap or click the numbers in order.
+Scoring: Your score is the time taken in seconds, to one decimal place. Lower is better. Misses are listed but add no time penalty beyond the seconds they cost you.
+
+### N-Back Focus
+URL: https://plaaaay.online/games/n-back/
+Category: Brain Games · Difficulty: Hard · Typical length: 2 min
+
+N-Back Focus shows a stream of letters, one every two and a half seconds. Press Match whenever the current letter is the same as the one shown two letters earlier.
+
+The run lasts 30 letters, and about three in ten of them are matches. You have to keep the last two letters in mind and update them every step.
+
+How to play:
+1. Watch the first two letters and remember them in order.
+2. From the third letter on, compare each new letter with the one two steps back.
+3. If they are the same, press Match (or Space). If not, do nothing.
+4. Keep updating your two-letter memory until all 30 letters have been shown.
+
+Controls: Tap or click Match. Keyboard: Space, Enter or M.
+Scoring: Score = hits (matches you caught) minus false alarms (Match pressed when it was not a match), never below zero. Missed matches do not subtract, but they are counted on the results screen. Higher is better; the maximum is 9.
+
+### Rule Switch
+URL: https://plaaaay.online/games/rule-switch/
+Category: Brain Games · Difficulty: Medium · Typical length: 1 min
+
+Rule Switch shows a number from 1 to 9 (never 5) on a coloured card. The colour tells you which question to answer: blue asks whether the number is odd or even, orange asks whether it is lower or higher than 5.
+
+The colour changes unpredictably, so you keep swapping between two rules against a 45-second clock.
+
+How to play:
+1. Look at the card colour first, then the number.
+2. Blue card: tap Odd or Even in the blue group.
+3. Orange card: tap Low (1–4) or High (6–9) in the orange group.
+4. Answering with the wrong group counts as a mistake, even if the answer would be right for the other rule.
+
+Controls: Tap the answer buttons. Keyboard: A = Odd, S = Even, K = Low, L = High.
+Scoring: One point per correct answer within 45 seconds. Mistakes score nothing but do not subtract. Higher is better.
+
+### Spot the Change
+URL: https://plaaaay.online/games/spot-the-change/
+Category: Brain Games · Difficulty: Medium · Typical length: 2–4 min
+
+Spot the Change shows a grid of coloured shapes for two seconds, blanks it for half a second, and then brings it back with exactly one shape altered. Either its shape or its colour has changed, and you have to tap it.
+
+Each success adds another shape, and the grid itself grows as the count rises.
+
+How to play:
+1. Look over the grid while it is visible for two seconds.
+2. After the brief blank, the grid returns with one cell different.
+3. Tap the cell you think changed.
+4. A wrong tap costs one of your three lives, and the changed cell is outlined so you can see what you missed.
+
+Controls: Tap or click a cell.
+Scoring: You score one point for every change you spot. The game ends when all three lives are gone. Higher is better.
+
+### Bigger Crowd
+URL: https://plaaaay.online/games/bigger-crowd/
+Category: Brain Games · Difficulty: Easy · Typical length: 1 min
+
+Bigger Crowd flashes two panels of scattered dots side by side for just over a second. Tap the panel that held more dots.
+
+The counts are never equal, but they get closer together the better you do, so the early rounds feel obvious and the later ones feel like a coin toss you can still win.
+
+How to play:
+1. Look at both panels while the dots are visible (1.2 seconds).
+2. Tap the panel you think had more dots. You can answer while the dots are showing or after they hide.
+3. Both counts are revealed, then the next pair appears.
+4. Answer as many pairs as you can in 45 seconds.
+
+Controls: Tap or click a panel. Keyboard: Left and Right arrow keys.
+Scoring: One point per correct choice within 45 seconds. Wrong choices do not subtract. Higher is better.
+
+## Puzzle Games
+
+Puzzle games reward patience more than speed. Each one on PLAAAAY gives you a clear goal, restore the picture, connect every pipe, switch off every light, and lets you work towards it at your own pace.
+Every puzzle is generated fresh when you press Play and is built to be solvable, either by scrambling a finished board with legal moves or by checking it with a solver. Your score is usually the number of moves or seconds you needed, so there is always room to do it more neatly next time.
+
+### Slide 15
+URL: https://plaaaay.online/games/slide-15/
+Category: Puzzle Games · Difficulty: Medium · Typical length: 3–5 min
+
+Slide 15 is the classic sliding tile puzzle: fifteen numbered tiles sit in a four-by-four frame with one empty space. The tiles start jumbled and your job is to slide them back into order, 1 to 15, with the gap finishing in the bottom-right corner.
+
+Every board is scrambled from the solved position using legal slides, so every puzzle can be solved.
+
+How to play:
+1. Look for the empty space in the frame.
+2. Tap any tile in the same row or column as the gap — that tile, and any between it and the gap, slide over in one move.
+3. Arrange the top row first (1–4), then the second row (5–8).
+4. Solve the last two rows together, working column by column from the left.
+5. The puzzle ends as soon as every tile is in its home square.
+
+Controls: Tap or click a tile. Keyboard: arrow keys move the tile next to the gap into it.
+Scoring: Your score is the number of moves. A slide counts as one move even when it pushes several tiles at once. Lower is better.
+
+### Lights Off
+URL: https://plaaaay.online/games/lights-off/
+Category: Puzzle Games · Difficulty: Medium · Typical length: 2–4 min
+
+Lights Off is a five-by-five panel of lamps. Pressing a lamp flips it and the four lamps directly above, below, left and right of it, so every press changes a little cross shape.
+
+Turn every lamp off to clear the board. There are three boards in a run, each one built from more hidden presses than the last.
+
+How to play:
+1. Look at the pattern of lit lamps.
+2. Tap a lamp to flip it and its up, down, left and right neighbours.
+3. Keep going until every lamp is dark.
+4. Clear three boards in a row to finish the run.
+
+Controls: Tap or click a lamp. Keyboard: Tab to a lamp, then Enter or Space.
+Scoring: Your score is the total number of presses across all three boards. Lower is better.
+
+### Double Up
+URL: https://plaaaay.online/games/double-up/
+Category: Puzzle Games · Difficulty: Medium · Typical length: 5–10 min
+
+Double Up is a sliding merge puzzle on a four-by-four board. Every swipe pushes all the tiles as far as they will go in that direction, and two tiles with the same number that collide join into one tile worth double.
+
+After each move a new 2 (or occasionally a 4) appears in an empty square. Keep merging to build a 2048 tile before the board jams.
+
+How to play:
+1. Swipe up, down, left or right on the board (or press the arrow keys).
+2. All tiles slide that way; matching pairs merge into one tile with double the value.
+3. A new small tile appears after every move that changes the board.
+4. The game ends when you make a 2048 tile, or when the board is full and nothing can merge.
+
+Controls: Swipe on the board, or drag with the mouse. Keyboard: arrow keys or W A S D.
+Scoring: Every merge adds the value of the new tile to your score — joining two 64s earns 64 + 64 = 128 points. Higher is better.
+
+### Pipe Flow
+URL: https://plaaaay.online/games/pipe-flow/
+Category: Puzzle Games · Difficulty: Medium · Typical length: 2–4 min
+
+Pipe Flow is a rotation puzzle. Water starts at the purple source and spreads through any pipes whose openings line up, and your job is to turn the tiles until every single tile is filled.
+
+Each board is built from a hidden network with no loops and then every tile is spun, so a full connection is always possible. Clear a five-by-five board and then a six-by-six one.
+
+How to play:
+1. Find the purple source tile — water flows out from there.
+2. Tap any tile to rotate it 90 degrees clockwise. Tiles with water in them turn blue.
+3. Line the openings up so the water reaches every tile on the board.
+4. Connect the whole grid to move on; solve both grids to finish.
+
+Controls: Tap or click a tile to rotate it. Keyboard: Tab to a tile, then Enter or Space.
+Scoring: Your score is the total number of taps (rotations) across both boards. Lower is better.
+
+### Pixel Logic
+URL: https://plaaaay.online/games/pixel-logic/
+Category: Puzzle Games · Difficulty: Medium · Typical length: 3–6 min
+
+Pixel Logic is a picture-by-numbers grid puzzle. The numbers beside each row and above each column tell you the lengths of the blocks of filled squares in that line, in order, with at least one gap between blocks.
+
+Use the clues to work out which squares to fill. You solve a 5x5 grid first and then a 7x7 grid.
+
+How to play:
+1. Read a clue such as "2 1": that line has a block of two filled squares, a gap, then a single filled square.
+2. In Fill mode, tap a square to fill it; tap again to clear it.
+3. Switch to Mark mode to put an × on squares you know are empty — marks are just notes.
+4. A clue turns pale when its line matches. Satisfy every row and column to finish the grid.
+
+Controls: Tap or click squares. Use the Fill / Mark buttons to switch mode. Keyboard: X toggles mark mode; Tab and Enter work on squares.
+Scoring: Your score is the total time in seconds for both grids. Lower is better. Any filling that matches all the clues counts as solved.
+
+### Mini Sudoku
+URL: https://plaaaay.online/games/sudoku-mini/
+Category: Puzzle Games · Difficulty: Medium · Typical length: 3–6 min
+
+Mini Sudoku is a six-by-six number placement puzzle. Fill the grid so that every row, every column and every 2x3 box contains the numbers 1 to 6 exactly once.
+
+Each puzzle is generated fresh and checked by a solver to make sure it has one, and only one, solution — so it can always be finished by reasoning, without guessing.
+
+How to play:
+1. Tap an empty square to select it.
+2. Tap a number on the pad (or press 1–6) to write it in. Del or Backspace clears the square.
+3. Bold numbers are given and cannot be changed.
+4. Any number that clashes with another in its row, column or box turns red.
+5. The puzzle ends as soon as the grid is full with no clashes.
+
+Controls: Tap a square, then tap a number. Keyboard: arrow keys move, 1–6 to enter, Backspace or 0 to clear.
+Scoring: Your score is the time taken in seconds. Lower is better.
+
+### Colour Flood
+URL: https://plaaaay.online/games/flood-fill/
+Category: Puzzle Games · Difficulty: Easy · Typical length: 2 min
+
+Colour Flood starts with a 12x12 patchwork of six colours. You own the patch in the top-left corner, and each time you pick a colour your whole patch changes to it — swallowing every touching square of that colour.
+
+Turn the entire board one colour within 22 moves.
+
+How to play:
+1. Your area is the block of matching colour connected to the top-left square.
+2. Tap one of the six colour buttons (or press 1–6). Your area changes to that colour and joins up with any neighbours of the same colour.
+3. Keep growing until the whole board is a single colour.
+4. You have 22 moves. Every board is checked by a solver to be finishable within that limit.
+
+Controls: Tap or click a colour button. Keyboard: 1–6.
+Scoring: Your score is the number of moves used. Lower is better. Running out of moves ends the game with a score of 99.
+
+### Tower Shift
+URL: https://plaaaay.online/games/tower-hanoi/
+Category: Puzzle Games · Difficulty: Easy · Typical length: 2–3 min
+
+Tower Shift is the Tower of Hanoi puzzle with five discs. All the discs start stacked on the left peg, largest at the bottom, and you need to rebuild the same tower on the right-hand peg.
+
+You may move only one disc at a time, and a disc may never sit on top of a smaller one. The shortest possible solution takes 31 moves.
+
+How to play:
+1. Tap a peg to lift its top disc.
+2. Tap another peg to drop the disc there. Tap the same peg again to put it back.
+3. A disc can only land on an empty peg or on a larger disc.
+4. Rebuild the full tower on the peg marked TARGET to finish.
+
+Controls: Tap or click a peg to lift, then another peg to drop. Keyboard: 1, 2, 3 select pegs; Escape puts the disc back.
+Scoring: Your score is the number of moves (each disc dropped on a new peg counts as one). Lower is better; 31 is a perfect game.
+
+### Peg Jump
+URL: https://plaaaay.online/games/peg-jump/
+Category: Puzzle Games · Difficulty: Medium · Typical length: 2–3 min
+
+Peg Jump is a solitaire puzzle on a triangle of fifteen holes. Fourteen holes start with pegs and one, chosen at random, is empty.
+
+Jump pegs over each other to remove them, like draughts. The game ends when no jump is possible, and the fewer pegs you leave behind the better — one is the ideal.
+
+How to play:
+1. Tap a peg. Pegs that can move have a yellow ring.
+2. Highlighted holes show where it can land: two holes away in a straight line, jumping over a neighbouring peg into an empty hole.
+3. Tap a highlighted hole to jump. The peg you jumped over is removed.
+4. Keep jumping until no moves are left.
+
+Controls: Tap or click a peg, then tap a highlighted hole. Keyboard: Tab to a hole, Enter or Space to select.
+Scoring: Your score is the number of pegs left when no jumps remain. Lower is better; 1 is a perfect game.
+
+### Pattern Swap
+URL: https://plaaaay.online/games/swap-puzzle/
+Category: Puzzle Games · Difficulty: Easy · Typical length: 2–3 min
+
+Pattern Swap cuts a freshly generated picture — a colour gradient, rings, a wave and bold shapes — into sixteen tiles and shuffles them. Swap tiles two at a time until the picture is whole again.
+
+Every picture is randomly made for your game, so you cannot memorise it; you have to read the clues in each tile.
+
+How to play:
+1. Glance at the small preview to see the finished picture.
+2. Tap a tile to select it, then tap another tile to swap the two.
+3. A tile that lands in its correct spot shows a small tick and locks in place.
+4. Keep swapping until all sixteen tiles are home.
+
+Controls: Tap or click two tiles to swap them. Keyboard: Tab to a tile, Enter or Space to select.
+Scoring: Your score is the number of swaps. Lower is better. The result screen also shows the fewest swaps that shuffle could have been solved in.
+
+## Reaction Games
+
+Reaction games measure how fast you notice something and respond. Some are pure speed, tap the moment the pad turns green, while others add a decision, like tapping only on the right signal or hitting a moving light at exactly the right moment.
+Scores are measured in your browser, so results depend a little on your device and screen. Compare yourself with your own best on the same device rather than with someone else’s phone.
+
+### Reaction Time
+URL: https://plaaaay.online/games/reaction-time/
+Category: Reaction Games · Difficulty: Easy · Typical length: 1 min
+
+Reaction Time measures how quickly you respond to a simple visual signal. The pad stays dark for a random moment, then flashes green — your job is to tap the instant it changes.
+
+You get five attempts and your average becomes your score, so one lucky tap is not enough. Consistency wins.
+
+How to play:
+1. Press Play, then watch the dark pad.
+2. When it turns green, tap or click it as fast as you can (Space and Enter also work).
+3. If you tap before it turns green, that attempt restarts — no penalty, but no shortcut either.
+4. Complete five rounds to see your average.
+
+Controls: Tap, click, or press Space / Enter.
+Scoring: Your score is the average of five reaction times in milliseconds. Lower is better, and your best average is saved on this device.
+
+### Aim Trainer
+URL: https://plaaaay.online/games/aim-trainer/
+Category: Reaction Games · Difficulty: Medium · Typical length: 1 min
+
+Aim Trainer is a pointing drill. A single round target appears somewhere in the arena, and as soon as you hit it the next one appears somewhere else.
+
+There are 25 targets in a run, they get a little smaller as you go, and clicking empty space costs you time. It rewards a quick, steady hand over wild flicking.
+
+How to play:
+1. Press Play — the clock starts as soon as the first target appears.
+2. Click or tap the red-and-white target.
+3. A new target appears immediately in a different spot; keep going.
+4. Avoid clicking empty space: each miss adds 0.4 seconds.
+5. Hit all 25 targets to finish.
+
+Controls: Click or tap the targets.
+Scoring: Your score is the average time per target in milliseconds: total time plus 400 ms for every miss, divided by 25. Lower is better.
+
+### Whack-a-Blob
+URL: https://plaaaay.online/games/whack-a-blob/
+Category: Reaction Games · Difficulty: Easy · Typical length: 1 min
+
+Whack-a-Blob is a fast tapping game played on a grid of nine holes. Round green blobs pop up for a moment and you bop them before they duck back down.
+
+Mixed in with the blobs are spiky red grumps. Hitting one of those costs you points, so you have to look before you tap.
+
+How to play:
+1. Watch the nine holes — blobs and grumps rise up at random.
+2. Tap or click a green blob to bop it.
+3. Leave the spiky red grumps alone; let them sink back down.
+4. Blobs appear more often and stay up for less time as the 45 seconds run out.
+5. On a keyboard, keys 1–9 match the holes, left to right, top row first.
+
+Controls: Tap or click the holes. Keyboard: 1–9 (top-left is 1, bottom-right is 9).
+Scoring: Each blob is worth 10 points. Each grump you hit takes away 15 points (the score never drops below zero). Blobs you miss cost nothing. Higher is better.
+
+### Go / No-Go
+URL: https://plaaaay.online/games/go-no-go/
+Category: Reaction Games · Difficulty: Medium · Typical length: 1–2 min
+
+Go / No-Go mixes quick tapping with holding back. Most of the time a green circle appears and you tap it as fast as you can, but every so often a red square shows up instead, and then the right move is to do nothing at all.
+
+Because green is more common, your hand gets into a rhythm — and the red squares are there to catch it.
+
+How to play:
+1. Watch the dark pad; a small cross marks the centre between trials.
+2. When a green circle appears, tap the pad (or press Space) straight away.
+3. When a red square appears, do not tap. Wait for it to disappear.
+4. Each shape stays for 0.8 seconds. There are 40 trials in total.
+
+Controls: Tap or click the pad. Keyboard: Space or Enter.
+Scoring: Every correct trial earns 100 points: a tap on a green circle or no tap on a red square. A tap on a green circle also earns a speed bonus of (600 − reaction ms) ÷ 5, so a 300 ms tap gets +60 and anything slower than 600 ms gets no bonus. Tapping a red square or missing a green circle scores nothing. Higher is better.
+
+### Tap Frenzy
+URL: https://plaaaay.online/games/tap-frenzy/
+Category: Reaction Games · Difficulty: Easy · Typical length: 1 min
+
+Tap Frenzy is as simple as it gets: one big pad, ten seconds, and as many taps as you can fit in.
+
+The clock does not start until your first tap, so you can settle your hand and pick your technique before you go.
+
+How to play:
+1. Get your finger, fingers or mouse ready over the pad.
+2. Tap once to start the 10-second clock.
+3. Keep tapping as fast as you can until the time bar empties.
+4. Watch the taps-per-second figure to see how your pace holds up.
+
+Controls: Tap or click the pad. Keyboard: Space or Enter (no auto-repeat).
+Scoring: Your score is the total number of taps registered in 10 seconds. Higher is better. Holding a key down does not repeat — every tap must be a separate press.
+
+### Choice Reflex
+URL: https://plaaaay.online/games/choice-reflex/
+Category: Reaction Games · Difficulty: Medium · Typical length: 1 min
+
+Choice Reflex adds a decision to a reaction test. After a random pause an arrow appears, pointing left or right, and you hit the matching half of the screen.
+
+It is a little slower than a plain reaction test because your brain has to pick a side first — and a wrong pick costs extra time.
+
+How to play:
+1. Wait while the pad shows only a small dot.
+2. When an arrow appears, tap the half of the pad it points to (or press the left / right arrow key).
+3. Pressing before the arrow appears restarts that trial with a new random delay.
+4. Complete 20 trials to see your average.
+
+Controls: Tap the left or right half of the pad. Keyboard: ← and → arrow keys.
+Scoring: Each trial's time is your reaction time in milliseconds; a wrong side adds a 300 ms penalty. Your score is the average over 20 trials. Lower is better.
+
+### Stop the Light
+URL: https://plaaaay.online/games/stop-the-light/
+Category: Reaction Games · Difficulty: Medium · Typical length: 1–3 min
+
+Stop the Light is a timing game on a ring of 24 lamps. A single light chases round the ring, and one lamp is circled in green as the target.
+
+Tap at the moment the light is on the target to score. Every hit makes the light run faster, and three misses end the game.
+
+How to play:
+1. Watch the light travel clockwise around the ring.
+2. Tap anywhere on the ring (or press Space) when the light sits on the green-circled lamp.
+3. A hit speeds the light up and moves the target; a miss costs one of your three lives.
+4. The game ends when all three lives are gone.
+
+Controls: Tap or click the ring. Keyboard: Space or Enter.
+Scoring: Your score is the number of times you stopped the light exactly on the target lamp. Higher is better.
+
+### Perfect Timer
+URL: https://plaaaay.online/games/perfect-second/
+Category: Reaction Games · Difficulty: Medium · Typical length: 1–2 min
+
+Perfect Timer tests your sense of time without a clock to lean on. Each round gives you a target between 3 and 8 seconds; you start a stopwatch and try to stop it exactly on that mark.
+
+The catch is that the stopwatch fades away after a second and a half, so most of the counting happens in your head.
+
+How to play:
+1. Read the target time at the top of the round.
+2. Press Start. The stopwatch runs visibly for 1.5 seconds, then disappears.
+3. Press Stop when you believe the target time has passed.
+4. See how early or late you were, then move on to the next round. There are five rounds.
+
+Controls: Tap or click the Start / Stop button. Keyboard: Space or Enter.
+Scoring: For each round the error is the gap between your stop time and the target, in milliseconds, early or late. Your score is the total error across all five rounds. Lower is better.
+
+### Tile Dash
+URL: https://plaaaay.online/games/tile-dash/
+Category: Reaction Games · Difficulty: Hard · Typical length: 1–3 min
+
+Tile Dash is a lane-tapping game. Rows of tiles stream down four lanes, and each row has exactly one dark tile that you must tap before it slides off the bottom.
+
+Tap a white cell or let a dark tile escape and the run is over. The stream gets faster with every tile you clear.
+
+How to play:
+1. Tap the dark tile marked START to set the tiles moving.
+2. Tap each dark tile as it comes down — any order works, but lower tiles are more urgent.
+3. Never tap a white cell in a row.
+4. Do not let any dark tile reach the bottom untapped.
+5. On a keyboard, D F J K (or 1–4) tap the lowest untouched tile in that lane.
+
+Controls: Tap or click the dark tiles. Keyboard: D F J K or 1 2 3 4 for the four lanes.
+Scoring: You score one point for every dark tile you tap. The run ends on your first mistake. Higher is better.
+
+### Edge Flash
+URL: https://plaaaay.online/games/edge-flash/
+Category: Reaction Games · Difficulty: Medium · Typical length: 1–3 min
+
+Edge Flash is a game about noticing things out of the corner of your eye. You keep your gaze on a cross in the middle of the board while a yellow dot flashes briefly at one of eight spots around the edge.
+
+After the flash, you tap the spot where it appeared. Each correct answer makes the next flash shorter.
+
+How to play:
+1. Fix your eyes on the white cross in the centre.
+2. A dot flashes at one of the eight outlined spots around the edge.
+3. When the outlines brighten, tap the spot where the dot appeared (or use the number pad: 8 is top, 9 top right, and so on).
+4. Correct answers shrink the flash by 15%; wrong answers cost a life. You have 3 lives.
+
+Controls: Tap or click a spot. Keyboard: number pad 1–9 (5 is the centre and is not used).
+Scoring: Your score is the number of flashes you located correctly before losing all three lives. Higher is better.
+
+## Memory Games
+
+Memory games give you something to hold in your head for a few seconds, a sequence of lights, the positions of tiles, a run of digits, and then ask for it back. Most of them grow by one step each time you succeed, so you always play right at the edge of what you can manage.
+Short-term memory is easily disrupted, so these games are best played somewhere you can concentrate for a minute or two. Many players find that saying sequences quietly to themselves or grouping items into chunks makes a big difference.
+
+### Echo Pads
+URL: https://plaaaay.online/games/echo-pads/
+Category: Memory Games · Difficulty: Medium · Typical length: 1–3 min
+
+Echo Pads lights up four coloured pads in a sequence. Repeat the sequence by tapping the pads in the same order.
+
+Every time you get it right, the same sequence plays again with one extra step on the end. One wrong tap ends the game, so it is all about how long a chain you can hold.
+
+How to play:
+1. Watch the pads light up one after another.
+2. When the message says it is your turn, tap the pads in the same order (or press keys 1–4).
+3. Get the whole sequence right and it replays with one new step added.
+4. A single wrong tap ends the run and shows which pad was expected.
+
+Controls: Tap or click the pads. Keyboard: 1 = Red, 2 = Blue, 3 = Green, 4 = Yellow.
+Scoring: Your score is the length of the longest sequence you repeated correctly. Higher is better.
+
+### Pair Flip
+URL: https://plaaaay.online/games/pair-flip/
+Category: Memory Games · Difficulty: Easy · Typical length: 1–3 min
+
+Pair Flip deals sixteen face-down cards hiding eight pairs of symbols. Turn over two at a time: if they match they stay face up, and if not they turn back over.
+
+Every symbol has its own shape and colour, so a match is never in doubt. The skill is remembering where everything was.
+
+How to play:
+1. Tap any card to turn it over.
+2. Tap a second card. If the two symbols match, both stay face up.
+3. If they do not match, both turn back after a moment; remember what and where they were.
+4. Keep going until all eight pairs are face up.
+
+Controls: Tap or click a card to turn it over.
+Scoring: Each pair of cards you turn over counts as one move. Your score is the total number of moves, and lower is better. Your time is shown too, but it does not affect the score.
+
+### Grid Recall
+URL: https://plaaaay.online/games/grid-recall/
+Category: Memory Games · Difficulty: Medium · Typical length: 2–4 min
+
+Grid Recall lights up a few cells of a grid for just over a second, then turns them off. Tap every cell that was lit.
+
+Each level adds a cell, and the grid itself grows from three by three up to six by six. Three wrong taps and the run is over.
+
+How to play:
+1. Watch the grid: some cells light up for about 1.2 seconds.
+2. When they go dark, tap all the cells that were lit, in any order.
+3. Clear the level by finding them all; the next level has one more cell.
+4. Tapping a cell that was not lit costs a life and shows the answer. You then retry the same level with a new pattern.
+
+Controls: Tap or click the cells.
+Scoring: Your score is the highest level you cleared. Higher is better.
+
+### Digit Span
+URL: https://plaaaay.online/games/digit-span/
+Category: Memory Games · Difficulty: Medium · Typical length: 2–4 min
+
+Digit Span flashes a string of digits one at a time, then asks you to type them back in the same order. It starts with three digits and adds one every time you get a sequence right.
+
+Two wrong answers end the run, so you can afford one slip along the way.
+
+How to play:
+1. Watch the card: digits appear one after another, less than a second each.
+2. When the keypad lights up, type the digits in the order they appeared.
+3. Your answer is checked as soon as you enter the last digit. Use Del to fix a typo before then.
+4. A correct answer adds a digit next time. A wrong answer shows the right sequence and you try a new one of the same length.
+
+Controls: Tap the on-screen keypad. Keyboard: number keys, Backspace to delete.
+Scoring: Your score is the longest sequence you typed back correctly. The run ends after two mistakes. Higher is better.
+
+### Reverse Span
+URL: https://plaaaay.online/games/reverse-span/
+Category: Memory Games · Difficulty: Hard · Typical length: 2–3 min
+
+Reverse Span lights up squares on a three by three grid one at a time. Your job is to tap them back in the opposite order, starting with the last one that lit.
+
+The first sequence has two squares, and every correct answer adds one more. Two mistakes end the game.
+
+How to play:
+1. Watch the squares light up in order.
+2. When the message says so, tap the same squares from last to first.
+3. The same square can appear more than once in a sequence, just never twice in a row.
+4. If you slip, the correct reverse order is shown with numbers, and you try a fresh sequence of the same length.
+
+Controls: Tap or click the squares. Keyboard: 1–9 (top-left is 1, bottom-right is 9).
+Scoring: Your score is the longest sequence you reversed correctly. Higher is better.
+
+### Word Vault
+URL: https://plaaaay.online/games/word-vault/
+Category: Memory Games · Difficulty: Medium · Typical length: 2–5 min
+
+Word Vault shows everyday words one at a time. For each word, decide whether it has already appeared earlier in this run, or whether it is new.
+
+About four in ten words are repeats, and the list of words to remember keeps growing the longer you last. Three mistakes end the game.
+
+How to play:
+1. Read the word on the card.
+2. Tap Seen if it has appeared at any point earlier in this run.
+3. Tap New if this is its first appearance.
+4. Each mistake costs a life; after three, the game ends.
+
+Controls: Tap Seen or New. Keyboard: S or Left arrow for Seen, N or Right arrow for New.
+Scoring: You score one point for every correct Seen or New answer. Higher is better.
+
+### What's Missing?
+URL: https://plaaaay.online/games/missing-piece/
+Category: Memory Games · Difficulty: Easy · Typical length: 2 min
+
+What's Missing? shows you a small set of coloured shapes for a few seconds. They vanish, then come back in a new arrangement with one piece taken away.
+
+Pick the missing piece from four options. Sets grow from four pieces to nine over ten rounds.
+
+How to play:
+1. Study the set of pieces while it is on screen.
+2. After a short pause, the set returns shuffled and one piece short.
+3. Choose the missing piece from the four options below (or press 1–4).
+4. Watch out: some options share a shape or a colour with the missing piece.
+
+Controls: Tap or click an option. Keyboard: 1–4 choose the options from left to right.
+Scoring: One point for each round where you pick the right piece, out of 10. Higher is better.
+
+### Path Recall
+URL: https://plaaaay.online/games/path-recall/
+Category: Memory Games · Difficulty: Medium · Typical length: 2–4 min
+
+Path Recall traces a route across a five by five grid, one square at a time, each step next to the last. Once it disappears, retrace the route by tapping the squares in the same order.
+
+Paths start three steps long and grow by one every time you finish one. You have three lives.
+
+How to play:
+1. Watch the red head move square by square, leaving a light trail behind it.
+2. When the grid clears, tap the first square of the path, then each following square in order.
+3. Correct squares turn green as you go.
+4. A wrong square costs a life and shows the full route with numbers. You then get a fresh path of the same length.
+
+Controls: Tap or click the squares in order.
+Scoring: Your score is the longest path you retraced correctly, up to a maximum of 16. Higher is better.
+
+### Hidden Numbers
+URL: https://plaaaay.online/games/hidden-numbers/
+Category: Memory Games · Difficulty: Hard · Typical length: 2–4 min
+
+Hidden Numbers scatters the numbers from 1 upwards across a grid. Take as long as you like to study them. The moment you tap 1, every other number is covered, and you must tap the rest in order from memory.
+
+You start with four numbers and get one more after every cleared board. Three wrong taps end the game.
+
+How to play:
+1. Study where each number sits; there is no time limit at this stage.
+2. Tap 1 when you are ready. The remaining numbers turn into blank purple tiles.
+3. Tap the tiles in number order: 2, then 3, and so on.
+4. A wrong tap costs a life and reveals the board. You then retry the same count on a new layout.
+
+Controls: Tap or click the squares.
+Scoring: Your score is the largest board you cleared, measured in numbers (for example, 9 means you tapped 1 to 9 from memory). Higher is better.
+
+### Symbol Spots
+URL: https://plaaaay.online/games/position-recall/
+Category: Memory Games · Difficulty: Medium · Typical length: 2–4 min
+
+Symbol Spots places a few distinct symbols on a four by four grid for a few seconds. Then the grid goes blank and you are shown one symbol at a time: tap the square where it was.
+
+Every symbol in the layout is asked about once, in random order. Layouts grow from three symbols to eight, and three mistakes end the game.
+
+How to play:
+1. Study the grid while the symbols are visible.
+2. When they disappear, look at the symbol shown above the grid.
+3. Tap the square where that symbol sat. The correct square is revealed after each answer.
+4. Once every symbol has been asked about, a new, bigger layout appears.
+
+Controls: Tap or click a square.
+Scoring: You score one point for each symbol placed correctly. Each wrong square costs one of three lives. Higher is better.
+
+## Number Games
+
+Number games turn mental arithmetic into something closer to a sport. Some are sprints, answer as many sums as you can in a minute, and others are small puzzles, like combining four numbers to hit a target or spotting the rule behind a sequence.
+Every question is generated and checked in code, so answers are always correct and there is exactly one right option. Difficulty climbs as you go, starting with friendly numbers and building up.
+
+### Quick Sums
+URL: https://plaaaay.online/games/quick-sums/
+Category: Number Games · Difficulty: Easy · Typical length: 1 min
+
+Quick Sums is a one-minute mental arithmetic sprint. A sum appears, you key in the answer, and the next one arrives the moment you get it right.
+
+The early questions are single-digit additions, but they do not stay that way: subtraction, times tables, division and two-digit numbers join in as your score climbs.
+
+How to play:
+1. Press Play and the 60-second clock starts straight away.
+2. Type the answer on the keypad or with your keyboard digits.
+3. As soon as you have typed as many digits as the answer has, it is checked automatically.
+4. A wrong answer clears the box so you can try the same sum again; Skip moves on if you are stuck.
+5. Keep going until the clock runs out.
+
+Controls: Tap the keypad or click it. Keyboard: digits 0–9, Backspace to delete, Enter to submit.
+Scoring: You score one point for every sum answered correctly within 60 seconds. Wrong attempts and skips cost nothing but time. Higher is better.
+
+### Times Table Dash
+URL: https://plaaaay.online/games/times-table-dash/
+Category: Number Games · Difficulty: Easy · Typical length: 1 min
+
+Times Table Dash is a 60-second multiple-choice run through the times tables from 2 to 12. Each question offers four answers, and the wrong ones are chosen to look tempting: neighbouring products from the same table and near misses.
+
+Answering correctly several times in a row builds a streak multiplier, so steady accuracy is worth more than reckless speed.
+
+How to play:
+1. Press Play; the clock starts at once.
+2. Read the multiplication and tap the correct product from the four options.
+3. Get five right in a row to earn double points, ten for triple and fifteen for quadruple.
+4. A wrong answer shows the correct product and resets your streak to zero.
+5. Keep answering until the minute is up.
+
+Controls: Tap or click an answer. Keyboard: 1, 2, 3, 4 choose the options left to right, top to bottom.
+Scoring: Each correct answer is worth 1 point times your current streak multiplier (×1, ×2 from the 6th in a row, ×3 from the 11th, ×4 from the 16th). Wrong answers score nothing and reset the streak. Higher is better.
+
+### Sum Pairs
+URL: https://plaaaay.online/games/sum-pairs/
+Category: Number Games · Difficulty: Easy · Typical length: 1–2 min
+
+Sum Pairs gives you a grid of numbers and a target. Find two numbers that add up to the target, tap them both, and they disappear.
+
+Every board is built entirely from matching pairs, so it can always be cleared completely. Clear one and a bigger board with a harder target takes its place, all within 90 seconds.
+
+How to play:
+1. Look at the target shown above the grid.
+2. Tap a number to select it, then tap a second number that makes the target with it.
+3. A correct pair vanishes; a wrong pair flashes red and nothing is removed.
+4. Tap a selected number again to deselect it.
+5. Clear the whole board to move on to the next, larger one.
+
+Controls: Tap or click the numbers.
+Scoring: You score one point for every correct pair removed before the 90 seconds run out. Wrong pairings do not cost points. Higher is better.
+
+### Sequence Sleuth
+URL: https://plaaaay.online/games/sequence-sleuth/
+Category: Number Games · Difficulty: Medium · Typical length: 2–3 min
+
+Sequence Sleuth shows you five numbers that follow a hidden rule and asks for the sixth. The rules start simple, such as adding the same amount each time, and progress to square numbers, triangular numbers, doubling, alternating steps and sequences where each term is the sum of the two before it.
+
+There are twelve sequences and no clock, so you can take the time to think.
+
+How to play:
+1. Study the five numbers in the row.
+2. Work out the rule that takes you from one number to the next.
+3. Tap the option that continues the sequence.
+4. After each answer the rule is explained, then the next sequence appears.
+5. Twelve sequences make a full game.
+
+Controls: Tap or click an answer. Keyboard: 1, 2, 3, 4 choose the options in reading order.
+Scoring: You get one point for each sequence completed correctly, out of 12. Higher is better.
+
+### Bigger Value
+URL: https://plaaaay.online/games/bigger-value/
+Category: Number Games · Difficulty: Medium · Typical length: 1 min
+
+Bigger Value puts two calculations side by side and asks which one comes out larger. It might be a pair of sums, a product against a difference, a percentage of a number or two fractions.
+
+The two values are never equal, and as you score more the gaps between them shrink, so a rough guess stops being enough.
+
+How to play:
+1. Press Play; you have 45 seconds.
+2. Compare the two cards and tap the one with the larger value.
+3. The correct card lights up green; if you picked wrongly, both values are shown.
+4. A new pair appears straight away. Every three correct answers make the pairs a little closer and more varied.
+
+Controls: Tap or click a card. Keyboard: Left arrow or 1 for the left card, Right arrow or 2 for the right card.
+Scoring: You score one point for each correct choice in 45 seconds. Wrong choices score nothing and cost a moment while the answer is shown. Higher is better.
+
+### Make the Target
+URL: https://plaaaay.online/games/make-target/
+Category: Number Games · Difficulty: Hard · Typical length: 3 min
+
+Make the Target gives you four numbers and a target. Combine the numbers two at a time with addition, subtraction, multiplication or division until one of your results equals the target.
+
+Every puzzle is created by actually combining its four numbers, so at least one solution always exists. Solve as many as you can in three minutes.
+
+How to play:
+1. Tap a number, then an operator, then a second number. The two are replaced by the result.
+2. Keep combining until one of the numbers on screen equals the target.
+3. Subtraction must give a result above zero, and division must come out exactly.
+4. Use Undo to step back, Reset to start the puzzle again, or Skip to see one solution and get a new puzzle.
+5. Solve as many puzzles as you can before the three minutes are up.
+
+Controls: Tap or click numbers and operators. Keyboard: 1–4 select numbers by position, + − * / choose the operator, Backspace undoes, Escape resets.
+Scoring: You score one point for each target reached within three minutes. Skipping costs nothing except the time already spent. Higher is better.
+
+### Missing Operator
+URL: https://plaaaay.online/games/missing-operator/
+Category: Number Games · Difficulty: Medium · Typical length: 1 min
+
+Missing Operator shows an equation with a gap where the sign should be, such as 8 ? 4 = 32. Choose plus, minus, times or divide to make it true.
+
+Every equation is checked so that exactly one choice works. After a few correct answers, equations with two gaps appear, and normal precedence rules apply: multiplication and division are done before addition and subtraction.
+
+How to play:
+1. Read the equation and the result on the right.
+2. Tap the operator that fills the gap correctly.
+3. For two-gap equations, fill the left gap first, then the right one; the answer is checked once both are filled.
+4. A wrong choice reveals the correct operator(s) and moves you on.
+5. Answer as many as you can in 60 seconds.
+
+Controls: Tap or click an operator. Keyboard: + - * (or x) / to choose, Backspace clears a half-filled answer.
+Scoring: You score one point for each equation completed correctly in 60 seconds. A wrong answer scores nothing. Higher is better.
+
+### Prime Time
+URL: https://plaaaay.online/games/prime-time/
+Category: Number Games · Difficulty: Medium · Typical length: 1 min
+
+Prime Time flashes up a number and asks one question: is it prime? A prime has exactly two factors, 1 and itself.
+
+The numbers start between 2 and 30 and the range widens with every answer, up to 200. Many of the non-primes are odd numbers that do not end in 5, so you cannot rely on the obvious giveaways.
+
+How to play:
+1. Press Play; you have 45 seconds.
+2. Decide whether the number shown is prime.
+3. Tap Prime or Not prime.
+4. If you get it wrong, the game shows a factor pair (or confirms it is prime) before moving on.
+
+Controls: Tap or click a button. Keyboard: P or Left arrow for Prime, N or Right arrow for Not prime.
+Scoring: You score one point for each correct judgement in 45 seconds. Wrong answers score nothing and pause you briefly while the explanation shows. Higher is better.
+
+### Estimate It
+URL: https://plaaaay.online/games/estimate-it/
+Category: Number Games · Difficulty: Medium · Typical length: 2 min
+
+Estimate It shows a calculation that would be tedious to work out exactly, such as 48 × 21 or 912 ÷ 8, and gives you five seconds to choose the closest of four rounded estimates.
+
+The options are spread well apart, so a sensible rounding is enough. The challenge is doing it quickly, and the calculations get larger over fifteen rounds.
+
+How to play:
+1. Read the calculation.
+2. Round the numbers in your head and work out roughly what the answer should be.
+3. Tap the estimate closest to the true answer before the bar runs out.
+4. The exact answer is shown after every round.
+5. Fifteen rounds make a game.
+
+Controls: Tap or click an estimate. Keyboard: 1, 2, 3, 4 choose the options in reading order.
+Scoring: You score one point for each round where you choose the closest estimate within five seconds, out of 15. Running out of time counts as a miss. Higher is better.
+
+### Balance the Scale
+URL: https://plaaaay.online/games/balance-the-scale/
+Category: Number Games · Difficulty: Medium · Typical length: 2 min
+
+Balance the Scale draws a simple equation as a pair of scales. Purple boxes each weigh an unknown amount, x, and the dark weights show plain numbers. The scale is level, so both sides weigh the same.
+
+Your job is to find x. Early rounds have boxes on one side only; later ones put boxes on both sides, so you need to take the same amount off each pan first.
+
+How to play:
+1. Look at the scale and the equation written underneath it.
+2. Work out how much a single box must weigh to keep the scale level.
+3. Tap the matching value of x from the four options.
+4. The answer is confirmed after each round; ten rounds make a game.
+
+Controls: Tap or click an answer. Keyboard: 1, 2, 3, 4 choose the options in reading order.
+Scoring: Each correct answer earns 100 points plus a speed bonus of up to 100 that drops by 10 for every second you take. Wrong answers score nothing. The maximum is 2,000. Higher is better.
+
+## Word Games
+
+Word games on PLAAAAY range from relaxed (find the hidden words in a grid) to frantic (type as many words as you can in sixty seconds). All of them use curated lists of common English words, so you should never be stuck on something obscure.
+Where spelling could differ between British and American English we have chosen words that are spelt the same in both, so a correct answer is always accepted.
+
+### Anagram Dash
+URL: https://plaaaay.online/games/anagram-dash/
+Category: Word Games · Difficulty: Medium · Typical length: 2 min
+
+Anagram Dash gives you a jumble of letters and 90 seconds to turn as many jumbles as possible back into words. Each puzzle uses every letter exactly once.
+
+The words start at four letters and grow to seven as you solve more, so the pressure builds while the clock runs down.
+
+How to play:
+1. Look at the scrambled letters in the lower row.
+2. Tap them in order to spell a word in the answer row above; tap the last placed letter or press Undo to take it back.
+3. When every letter is placed, the word is checked automatically. Any real word that uses all the letters counts, not only the one we had in mind.
+4. Stuck? Shuffle to see the letters in a new order, or Skip to move on (the answer is shown).
+5. Keep going until the 90 seconds run out.
+
+Controls: Tap or click letters. Keyboard: type letters, Backspace to undo, Esc to clear, Space to shuffle, Enter to skip.
+Scoring: Each solved word scores 10 points per letter, so a four-letter word is worth 40 and a seven-letter word 70. Skipping costs nothing but scores nothing. Higher is better.
+
+### Mystery Word
+URL: https://plaaaay.online/games/mystery-word/
+Category: Word Games · Difficulty: Easy · Typical length: 2–5 min
+
+Mystery Word hides a word behind a row of blanks and tells you only its category. You uncover it one letter at a time.
+
+Every letter that is not in the word drains the meter. Six misses on a single word ends the run, so the aim is to solve as many words in a row as you can.
+
+How to play:
+1. Read the category hint above the blanks.
+2. Tap a letter on the keyboard, or type it. Every copy of that letter in the word is revealed.
+3. A letter that is not in the word costs one segment of the meter.
+4. Solve the word before the meter empties and a new word appears with a full meter.
+5. The run ends when you lose a word; the hidden word is then shown.
+
+Controls: Tap or click the on-screen keyboard, or type letters on a physical keyboard.
+Scoring: Your score is the number of words you solved before running out of guesses on one. Higher is better.
+
+### Word Search
+URL: https://plaaaay.online/games/word-search/
+Category: Word Games · Difficulty: Easy · Typical length: 1–3 min
+
+Word Search hides six words from one theme in an 8 by 8 grid of letters. The theme and the six words are listed; your job is to find where each one is hiding.
+
+Words can run across, down or diagonally, and they can be written forwards or backwards. The clock runs until the last word is found.
+
+How to play:
+1. Check the theme and the list of six words under the grid.
+2. Find a word in the grid, then tap its first letter and its last letter. You can also drag from one end to the other.
+3. A correct word is coloured in and crossed off the list.
+4. Tap a highlighted starting letter again to cancel it.
+5. Find all six words to stop the clock.
+
+Controls: Tap the first and last letters, or drag across a word. Works with mouse and touch.
+Scoring: Your score is the time in seconds it takes to find all six words. Lower is better.
+
+### Type Sprint
+URL: https://plaaaay.online/games/type-sprint/
+Category: Word Games · Difficulty: Medium · Typical length: 1 min
+
+Type Sprint is a one-minute typing test made of short, everyday words. Type the highlighted word, press Space, and the next one moves into place.
+
+The list starts with short words and slowly brings in longer ones. Your speed is worked out from the words you type correctly.
+
+How to play:
+1. Press Play; the timer starts straight away and the text box is ready for typing (tap it on a phone).
+2. Type the highlighted word. The box turns red if you have made a slip.
+3. Press Space or Enter to submit the word and move on. Wrong words are counted but add nothing to your speed.
+4. Keep going until the 60 seconds are up.
+
+Controls: Physical or on-screen keyboard. Space or Enter submits each word; Backspace corrects.
+Scoring: Your score is words per minute, using the usual typing convention that one "word" is five characters. Only correctly typed words (plus their spaces) count. Accuracy is shown alongside. Higher is better.
+
+### Vowel Void
+URL: https://plaaaay.online/games/vowel-void/
+Category: Word Games · Difficulty: Easy · Typical length: 1 min
+
+Vowel Void shows a word with every vowel taken out, leaving only its consonants and a row of gaps. A category hint tells you what kind of word it is.
+
+Four words are offered and exactly one fits the pattern. Find it, and as many more as you can, before the minute is up.
+
+How to play:
+1. Read the category and the pattern, for example B _ N _ N _ for a fruit.
+2. Each gap stands for one vowel: A, E, I, O or U. Y is treated as a consonant and is always shown.
+3. Pick the option whose consonants sit in exactly the same places as the pattern.
+4. The correct word is shown after each answer, then the next pattern appears.
+
+Controls: Tap or click an answer. Keyboard: keys 1 to 4.
+Scoring: You score one point for each correct answer in 60 seconds. Wrong answers score nothing but cost a little time. Higher is better.
+
+### Five Letter Hunt
+URL: https://plaaaay.online/games/five-letter-hunt/
+Category: Word Games · Difficulty: Medium · Typical length: 2–4 min
+
+Five Letter Hunt hides one five-letter word and gives you six guesses to find it. After each guess, the tiles change colour to show how close you were.
+
+Use those clues to narrow down the possibilities and pin down the word in as few guesses as you can.
+
+How to play:
+1. Type a real five-letter word and press Enter.
+2. Green means the letter is in the word and in that exact spot.
+3. Yellow means the letter is in the word but somewhere else.
+4. Grey means the letter is not in the word (or not any more times than already marked).
+5. The keyboard keeps track of what you have learned about each letter. You have six guesses.
+
+Controls: Tap the on-screen keyboard or type. Enter submits a guess; Backspace or Del removes a letter.
+Scoring: Your score is the number of guesses you needed, from 1 to 6. Missing the word counts as 7. Lower is better.
+
+### Synonym Snap
+URL: https://plaaaay.online/games/word-match/
+Category: Word Games · Difficulty: Easy · Typical length: 1 min
+
+Synonym Snap shows you a word and four possible partners. One of them means the same thing; the other three do not.
+
+Pick the matching word as quickly as you can and see how many pairs you can snap together in a minute.
+
+How to play:
+1. Read the word on the card.
+2. Choose the option that has the closest meaning, such as "quick" for "fast".
+3. Correct answers turn green and the next word appears straight away.
+4. After a wrong answer the correct pair is shown for a moment before you continue.
+5. Answer as many as you can in 60 seconds.
+
+Controls: Tap or click an answer. Keyboard: keys 1 to 4.
+Scoring: One point per correct match in 60 seconds. Higher is better. The streak counter is just for fun and does not change the score.
+
+### Odd Word Out
+URL: https://plaaaay.online/games/odd-word-out/
+Category: Word Games · Difficulty: Easy · Typical length: 2–3 min
+
+Odd Word Out shows four words. Three of them share something clear, such as being birds, metals or ways to cook, and one does not belong.
+
+There are 12 sets in a game and no clock, so you can take a moment to think. After each answer the shared category is revealed with a short explanation.
+
+How to play:
+1. Read all four words before choosing.
+2. Work out what three of them have in common.
+3. Tap the word that does not fit the group.
+4. Read the category and explanation, then press Next.
+5. Finish all 12 sets to see your score.
+
+Controls: Tap or click a word. Keyboard: keys 1 to 4 to answer, Enter or Space for Next.
+Scoring: One point for each set where you pick the odd word, out of 12. Higher is better.
+
+### Letter Builder
+URL: https://plaaaay.online/games/letter-builder/
+Category: Word Games · Difficulty: Medium · Typical length: 2 min
+
+Letter Builder deals you seven letters taken from one seven-letter word. You have two minutes to make as many real words as you can from them.
+
+Each letter tile can be used once per word. Short words add up, but long words are worth far more, and using all seven letters is the big prize.
+
+How to play:
+1. Tap letters, or type them, to build a word in the box above the tiles.
+2. Press Enter to submit. Words must be at least three letters long and in the word list.
+3. Use Undo to remove the last letter, or Shuffle to rearrange the tiles for fresh ideas.
+4. Each word only counts once. Your words are listed under the buttons.
+5. When two minutes are up, the hidden seven-letter word is revealed.
+
+Controls: Tap or click letters. Keyboard: type letters, Enter to submit, Backspace to undo, Esc to clear, Space to shuffle.
+Scoring: Points depend on length: 3 letters = 1, 4 = 2, 5 = 4, 6 = 7 and all 7 letters = 12. Your score is the total. The counter shows how many words were possible. Higher is better.
+
+### Spell Check
+URL: https://plaaaay.online/games/spell-check/
+Category: Word Games · Difficulty: Medium · Typical length: 1 min
+
+Spell Check shows one word at a time. Sometimes it is spelt correctly and sometimes it carries one of the misspellings people make most often, such as a swapped I and E or a missing double letter.
+
+Decide which it is, quickly. You have 45 seconds. Every word is spelt the same way in British and American English, so there are no trick regional spellings.
+
+How to play:
+1. Look at the word on the card.
+2. Tap Correct if it is spelt properly, or Misspelt if it is not.
+3. After each answer you see whether you were right, and the correct spelling if the word was misspelt.
+4. Keep going until the 45 seconds run out.
+
+Controls: Tap or click Correct or Misspelt. Keyboard: C or Left arrow for Correct, M or Right arrow for Misspelt.
+Scoring: One point for each correct judgement in 45 seconds. Wrong answers score nothing and keep the card up a little longer. Higher is better.
+
+## Logic Games
+
+Logic games are about reasoning rather than reflexes. Half of them pit you against a computer opponent, four in a row, tic-tac-toe, Nim, dots and boxes, and the other half are deduction puzzles where every answer follows from the clues.
+Computer opponents are tuned to be beatable: they play solid moves but are not perfect, so careful play is rewarded. Deduction puzzles such as Binary Grid are generated with exactly one solution.
+
+### Tic-Tac-Toe
+URL: https://plaaaay.online/games/tic-tac-toe/
+Category: Logic Games · Difficulty: Easy · Typical length: 2–3 min
+
+Tic-Tac-Toe against the computer, played as a five-game match. You are X; get three in a row across, down or diagonally before the computer does.
+
+The computer is loose in the first game and sharpens up as the match goes on — by the last game it rarely makes a mistake. You and the computer take turns to start.
+
+How to play:
+1. You play X, the computer plays O.
+2. On your turn, tap an empty square (or press 1–9, counting from the top-left).
+3. Three of your marks in a line wins the game; a full board with no line is a draw.
+4. Play all five games. Who starts alternates each game.
+
+Controls: Tap or click a square. Keyboard: 1–9 (top-left to bottom-right).
+Scoring: Each win is worth 3 points and each draw 1 point. Your score is the total after five games — higher is better, with 15 the maximum.
+
+### Four in a Row
+URL: https://plaaaay.online/games/four-in-a-row/
+Category: Logic Games · Difficulty: Hard · Typical length: 3–5 min
+
+Four in a Row is the drop-disc strategy game on a board seven columns wide and six rows high. You and the computer take turns dropping discs into a column, and each disc falls to the lowest free space.
+
+The first to line up four of their own discs — across, up and down, or diagonally — wins. The computer looks several moves ahead, always takes a winning move and always blocks an obvious one.
+
+How to play:
+1. You play the red-orange discs and move first.
+2. Tap anywhere in a column (or press 1–7) to drop a disc into it.
+3. Make a line of four in any direction to win.
+4. If the board fills with no line of four, the game is a draw.
+
+Controls: Tap or click a column. Keyboard: 1–7.
+Scoring: A win scores 3, a draw 1 and a loss 0. Higher is better.
+
+### Code Crack
+URL: https://plaaaay.online/games/code-crack/
+Category: Logic Games · Difficulty: Medium · Typical length: 3–5 min
+
+Code Crack is a deduction game. The computer picks a secret code of four colours from a set of six — colours can repeat — and you have ten guesses to find it.
+
+After each guess you get pins telling you how close you were, but not which positions they refer to. Work out the code from the pattern of clues.
+
+How to play:
+1. Tap colours (or press 1–6) to fill the four slots. Tap a filled slot to remove it.
+2. Press Check guess (or Enter) to submit.
+3. A solid pin means one colour is right and in the right place; a ring means a colour is in the code but in a different place.
+4. Pins are not in slot order — use your guesses together to narrow things down.
+5. Get four solid pins to crack the code.
+
+Controls: Tap or click colours and buttons. Keyboard: 1–6 add a colour, Backspace removes, Enter checks.
+Scoring: Your score is the number of guesses used. Lower is better. If you do not crack it in ten, the score is 11.
+
+### Mine Field
+URL: https://plaaaay.online/games/mine-field/
+Category: Logic Games · Difficulty: Medium · Typical length: 2–5 min
+
+Mine Field hides ten mines in a nine-by-nine grid. Uncover every square that does not contain a mine, using the numbers as clues.
+
+Each uncovered number tells you how many of the eight surrounding squares hold a mine. Your first dig is always safe and always opens up a patch of the board.
+
+How to play:
+1. Tap any square to start. A blank area opens up with numbers around its edge.
+2. A number shows how many mines touch that square, including diagonally.
+3. Mark squares you know are mines with a flag: switch to Flag mode, long-press, or right-click.
+4. Tapping a number whose mines are all flagged opens its remaining neighbours.
+5. Uncover every safe square to win. Uncover a mine and the game ends.
+
+Controls: Tap or click to dig. Flag with Flag mode, a long-press, or right-click. Keyboard: F toggles Dig/Flag; Tab and Enter work on squares.
+Scoring: Your score is the time in seconds to clear the field. Lower is better. Hitting a mine ends the run without a time.
+
+### Nim Duel
+URL: https://plaaaay.online/games/nim-duel/
+Category: Logic Games · Difficulty: Medium · Typical length: 2–3 min
+
+Nim Duel is the ancient take-away game of Nim, played best of three against the computer. There are three or four heaps of sticks; on each turn a player removes as many sticks as they like from a single heap.
+
+Whoever takes the very last stick wins. Every game starts from a position where the first player — you — can force a win with perfect play.
+
+How to play:
+1. Tap a stick: it and every stick to its right in that heap are selected.
+2. Press the Take button to remove them. You must take at least one stick, from one heap only.
+3. The computer then takes its turn.
+4. Take the final stick to win the game. First to two game wins takes the duel.
+
+Controls: Tap or click sticks, then press the Take button.
+Scoring: Your score is the number of games you win in the duel (0, 1 or 2). Higher is better.
+
+### Flip It
+URL: https://plaaaay.online/games/flip-it/
+Category: Logic Games · Difficulty: Medium · Typical length: 3–5 min
+
+Flip It is a disc-flipping strategy game on a compact six-by-six board, played against the computer. You play dark discs, the computer plays light ones.
+
+Place a disc so that it traps a straight line of the computer’s discs between your new disc and one you already have; every trapped disc flips to your colour. When neither side can move, the player with more discs wins.
+
+How to play:
+1. Small dots mark the squares where you can legally play.
+2. Tap a dotted square. All computer discs trapped in straight lines (across, down or diagonal) between it and your other discs flip to dark.
+3. If you have no legal move, you pass automatically; the same goes for the computer.
+4. The game ends when neither player can move.
+
+Controls: Tap or click a highlighted square.
+Scoring: Your score is your disc count minus the computer’s disc count at the end. Higher is better; a negative score means the computer won.
+
+### Binary Grid
+URL: https://plaaaay.online/games/binary-grid/
+Category: Logic Games · Difficulty: Medium · Typical length: 3–6 min
+
+Binary Grid is a six-by-six logic puzzle using only 0s and 1s. Some squares are filled in for you; complete the rest so the grid follows three simple rules.
+
+No more than two of the same digit may sit next to each other in a row or column, every row and column has exactly three 0s and three 1s, and no two rows (or two columns) may be identical. Each puzzle is checked by a solver to have exactly one answer.
+
+How to play:
+1. Tap an empty square to place a 0; tap again for a 1; a third tap clears it.
+2. Squares with a small dot are given and cannot be changed.
+3. Avoid three equal digits in a line, keep three of each digit per row and column, and make every row and every column different.
+4. Squares that break a rule turn red.
+5. Fill the whole grid with no red squares to finish.
+
+Controls: Tap or click squares to cycle their value. Keyboard: Tab to a square, then Enter or Space.
+Scoring: Your score is the time taken in seconds. Lower is better.
+
+### Queens Quest
+URL: https://plaaaay.online/games/queens-quest/
+Category: Logic Games · Difficulty: Medium · Typical length: 3–6 min
+
+Queens Quest is the classic queens placement puzzle on three boards of growing size. A chess queen attacks along its row, its column and both diagonals; place one queen per row so that none of them can attack another.
+
+Solve a 5x5 board with five queens, a 6x6 with six, and finally the full 8x8 with eight.
+
+How to play:
+1. Tap a square to place a queen; tap it again to remove it.
+2. Squares any queen can reach are shaded, so you can see where the next queen cannot go.
+3. Queens that attack each other turn red.
+4. Place the full set of queens with no red to clear the board and move to the next one.
+
+Controls: Tap or click a square to place or remove a queen.
+Scoring: Your score is the total time in seconds across all three boards. Lower is better.
+
+### Dots & Boxes
+URL: https://plaaaay.online/games/dots-and-boxes/
+Category: Logic Games · Difficulty: Medium · Typical length: 3–4 min
+
+Dots & Boxes is the pencil-and-paper game on a five-by-five grid of dots, played against the computer. Players take turns joining two neighbouring dots with a line.
+
+Whoever draws the fourth side of a box claims it and must draw again. When every line is drawn, the player with more of the sixteen boxes wins.
+
+How to play:
+1. On your turn, tap the space between two neighbouring dots to draw a line there.
+2. If your line completes a box, it is yours and you take another turn.
+3. Otherwise the computer moves. It also claims boxes and moves again when it completes one.
+4. The game ends when all 40 lines are drawn.
+
+Controls: Tap or click between two dots to draw a line.
+Scoring: Your score is the number of boxes you claim (out of 16). Higher is better; the result also shows whether you won, lost or drew.
+
+### Knight's Tour
+URL: https://plaaaay.online/games/knight-tour/
+Category: Logic Games · Difficulty: Medium · Typical length: 2–3 min
+
+Knight’s Tour asks you to steer a chess knight around a five-by-five board, landing on each square at most once. The knight starts in a corner and moves in its usual L-shape.
+
+The tour ends when every square has been visited or when the knight has no unvisited square within reach. A complete 25-square tour is possible from every corner.
+
+How to play:
+1. The knight starts in a corner, which counts as square 1.
+2. Tap a highlighted square to jump there: two squares in one direction and one to the side.
+3. Each square you land on shows its step number and cannot be visited again.
+4. Keep going until the knight is stuck or the board is full.
+
+Controls: Tap or click a highlighted square.
+Scoring: Your score is the number of squares visited, including the starting corner. Higher is better; 25 is a perfect tour.
+
+## Quick Challenges
+
+Quick Challenges are built for the moments in between: waiting for the kettle, a queue, the end of a meeting. Each one has a single simple rule and a short timer, so you know exactly how long it will take.
+Because rounds are so short, they are ideal for beating your own best: one more try only costs you a minute.
+
+### True or False Blitz
+URL: https://plaaaay.online/games/true-false-blitz/
+Category: Quick Challenges · Difficulty: Easy · Typical length: 1 min
+
+True or False Blitz shows you one finished sum at a time, such as 7 × 8 = 54, and you decide whether it is right. There is no typing — just a quick True or False.
+
+The wrong statements are deliberately close to the real answer, so a glance is not enough. You have 60 seconds.
+
+How to play:
+1. Read the statement in the middle of the screen.
+2. Tap True if the answer shown is correct, or False if it is not.
+3. A new statement appears immediately after each answer.
+4. Sums start with small additions and subtractions, then bring in times tables and division.
+
+Controls: Tap or click True / False. Keyboard: T or ← for True, F or → for False.
+Scoring: Each correct answer scores 10 points plus a streak bonus of 2 points for every answer in your current run of correct answers beyond the first, up to +10 (so the sixth correct in a row and beyond earn 20). A wrong answer scores nothing and resets the streak. Higher is better.
+
+### Higher or Lower
+URL: https://plaaaay.online/games/higher-lower/
+Category: Quick Challenges · Difficulty: Easy · Typical length: 1–3 min
+
+Higher or Lower is the classic card guessing game. One card is face up; you call whether the next card off the deck will be higher or lower.
+
+Guess right and your streak grows. If the next card has the same value, it is a push — no point, but no harm either. One wrong call ends the run.
+
+How to play:
+1. Look at the face-up card. Aces are low (1) and Kings are high (13).
+2. Tap Higher or Lower to predict the next card.
+3. The next card is turned over; if you were right it becomes the new card to beat.
+4. A card of equal value is a push: the game continues with no point scored.
+5. The run ends on your first wrong guess.
+
+Controls: Tap or click Higher / Lower. Keyboard: ↑ or H for Higher, ↓ or L for Lower.
+Scoring: Your score is the number of correct guesses in a row before your first wrong call. Pushes do not add to the streak or end it. Higher is better.
+
+### Swipe Direction
+URL: https://plaaaay.online/games/swipe-direction/
+Category: Quick Challenges · Difficulty: Medium · Typical length: 1 min
+
+Swipe Direction flashes up one big arrow at a time, and you swipe the way it points. Simple enough — until a coral-red arrow appears, which means you must swipe the opposite way.
+
+You have 30 seconds, and the reversed arrows become more frequent the better you do.
+
+How to play:
+1. Look at the arrow in the box.
+2. If it is purple, swipe in the direction it points (or press that arrow key, or tap the matching button).
+3. If it is coral red, swipe the opposite way: a coral up-arrow means swipe down.
+4. A new arrow appears straight after each answer. Keep going until the time runs out.
+
+Controls: Swipe on the box (touch or mouse drag), tap the arrow buttons, or use the keyboard arrow keys.
+Scoring: Each correct swipe scores 1 point and each wrong swipe loses 1 point (the score never goes below zero). Higher is better.
+
+### Clock Reader
+URL: https://plaaaay.online/games/clock-read/
+Category: Quick Challenges · Difficulty: Easy · Typical length: 1 min
+
+Clock Reader shows an analogue clock face and four possible times. Pick the one the clock is showing before the minute runs out.
+
+The early clocks show whole hours, then the game moves on to quarter hours, five-minute steps and finally exact minutes. The wrong answers are typical misreadings, such as mixing up the two hands.
+
+How to play:
+1. Look at the clock: the short black hand shows the hour, the long red hand shows the minutes.
+2. Tap the matching time from the four options (or press 1–4).
+3. A new clock appears after each answer; wrong answers show the correct time briefly.
+4. Every few correct answers the clocks become more precise.
+
+Controls: Tap or click an answer. Keyboard: 1–4 for the options, left to right, top to bottom.
+Scoring: You score 1 point for each clock read correctly in 60 seconds. Wrong answers do not lose points, but the short pause costs you time. Higher is better.
+
+### Same or Different
+URL: https://plaaaay.online/games/same-or-different/
+Category: Quick Challenges · Difficulty: Medium · Typical length: 1 min
+
+Same or Different puts two short rows of shapes in front of you. Decide whether they match exactly — same shapes, same order — or whether something has changed.
+
+The rows start three shapes long and grow as you score, up to eight. You have 45 seconds.
+
+How to play:
+1. Compare the two rows of shapes.
+2. Tap Same if every position matches, or Different if any shape is changed or two neighbours have swapped places.
+3. A new pair appears immediately after each answer.
+4. Every four correct answers adds another shape to the rows.
+
+Controls: Tap or click Same / Different. Keyboard: S or ← for Same, D or → for Different.
+Scoring: You score 1 point for every correct answer in 45 seconds. Wrong answers do not lose points. Higher is better.
+
+### Shape Sorter
+URL: https://plaaaay.online/games/shape-sorter/
+Category: Quick Challenges · Difficulty: Medium · Typical length: 1 min
+
+Shape Sorter hands you one shape at a time to send left or right. Round shapes — circles, ovals, rings and eggs — go one way; shapes with corners go the other.
+
+Every ten points the rule swaps sides, and the banner above the shape tells you the new arrangement. You have 40 seconds.
+
+How to play:
+1. Check the banner: it shows which side round shapes go to and which side angular shapes go to.
+2. Send each shape to its side with the buttons, a left/right swipe on the shape, or the arrow keys.
+3. Colour and rotation do not matter — only whether the shape has corners.
+4. At 10, 20, 30… points the sides swap. The banner flashes and the buttons update.
+
+Controls: Tap the left/right buttons, swipe the shape left or right, or use the ← and → keys.
+Scoring: You score 1 point for every shape sent to the correct side. Wrong answers do not lose points but do not count either. Higher is better.
+
+### Star Count
+URL: https://plaaaay.online/games/star-count/
+Category: Quick Challenges · Difficulty: Medium · Typical length: 1–2 min
+
+Star Count flashes up a grid of coloured shapes for about two seconds. Hidden among circles, squares, crosses and pentagons are a handful of five-pointed stars — your job is to say how many there were.
+
+There are ten rounds. The grid grows from 3×3 to 5×5 and the number of stars rises as you go.
+
+How to play:
+1. Wait for the grid to appear after the short “Get ready” pause.
+2. Count the five-pointed stars before the grid disappears (about two seconds).
+3. Pick your answer from the four numbers (or press 1–4).
+4. The grid reappears with the stars highlighted so you can check, then the next round starts.
+
+Controls: Tap or click a number. Keyboard: 1–4 for the four answers, left to right.
+Scoring: You score 1 point for each round answered correctly, out of 10. Higher is better.
+
+### Colour Namer
+URL: https://plaaaay.online/games/color-namer/
+Category: Quick Challenges · Difficulty: Easy · Typical length: 1 min
+
+Colour Namer shows a large swatch of colour and four colour names. Tap the name that matches the swatch — as many as you can in 45 seconds.
+
+It starts gently, but from the eighth swatch onwards the names are printed in the wrong inks, and one of them is always printed in the swatch’s own colour to lure you in.
+
+How to play:
+1. Look at the big swatch.
+2. Tap the button with the matching colour name (or press 1–4).
+3. From round 8, read the words and ignore the colour they are printed in.
+4. Keep going until the 45 seconds are up.
+
+Controls: Tap or click a colour name. Keyboard: 1–4 for the options, left to right, top to bottom.
+Scoring: You score 1 point for each colour named correctly. Wrong answers do not lose points but add a short pause. Higher is better.
+
+### Pie Compare
+URL: https://plaaaay.online/games/pie-compare/
+Category: Quick Challenges · Difficulty: Medium · Typical length: 1 min
+
+Pie Compare shows two pie charts side by side, each with one coloured slice. Tap the pie whose slice is the larger fraction of the whole.
+
+The first pairs are easy to tell apart, but the gap shrinks with every correct answer, down to just two percentage points. The two are never equal. You have 45 seconds.
+
+How to play:
+1. Look at the coloured slice in each pie.
+2. Tap the pie with the bigger slice (or press ← / →).
+3. After each answer you see both percentages, then a new pair appears.
+4. Each correct answer makes the difference between the slices smaller.
+
+Controls: Tap or click a pie. Keyboard: ← for the left pie, → for the right pie.
+Scoring: You score 1 point for each correct pick in 45 seconds. Wrong picks do not lose points but show the answer for a moment longer. Higher is better.
+
+### Even or Odd
+URL: https://plaaaay.online/games/even-odd-dash/
+Category: Quick Challenges · Difficulty: Easy · Typical length: 1–2 min
+
+Even or Odd drops one number at a time towards a red line. Before it lands, tap Even or Odd.
+
+Numbers start as single digits and gain a digit every five points, up to six digits long, and they fall faster as you go. Three mistakes and the game is over.
+
+How to play:
+1. Watch the number falling from the top.
+2. Tap Even or Odd (or press E / O) before it touches the red line.
+3. A wrong answer or a number that lands costs one of your three lives.
+4. Every five points the numbers get one digit longer; they also fall a little faster after each point.
+
+Controls: Tap Even / Odd. Keyboard: E or ← for Even, O or → for Odd.
+Scoring: You score 1 point for every number you classify correctly before it lands. The game ends when all three lives are lost. Higher is better.
+
+## Casual Games
+
+Casual games are the ones you can play with half your attention: sort colours into tubes, swap shapes into lines, fit blocks onto a board. There is no rush unless you want one.
+They are also some of the easiest games to come back to. Most save your best score on this device, so you can chip away at a better result over a few sessions.
+
+### Tile Collapse
+URL: https://plaaaay.online/games/tile-collapse/
+Category: Casual Games · Difficulty: Easy · Typical length: 3–5 min
+
+Tile Collapse is a calm clearing puzzle played on a tall board of coloured tiles. Tap any cluster of two or more touching tiles of the same colour and it disappears; everything above drops down and empty columns slide together.
+
+Big clusters are worth far more than small ones, so the real game is setting up large groups before you pop them.
+
+How to play:
+1. Look for two or more tiles of the same colour touching side by side or above and below.
+2. Tap or click one tile in the group to clear the whole group.
+3. Tiles above fall into the gaps, and any empty column closes up from the right.
+4. The game ends when no group of two or more is left anywhere on the board.
+
+Controls: Tap or click a tile to clear its group.
+Scoring: Each group scores (n − 1)², where n is the number of tiles in it: 2 tiles = 1 point, 5 tiles = 16, 10 tiles = 81. Clearing the whole board adds a 500-point bonus. Higher is better.
+
+### Tube Sort
+URL: https://plaaaay.online/games/tube-sort/
+Category: Casual Games · Difficulty: Medium · Typical length: 2–5 min
+
+Tube Sort is a pouring puzzle. Five colours are jumbled across five tubes, and two empty tubes give you room to manoeuvre. Pour colours between tubes until every tube holds a single colour.
+
+Every puzzle is checked by a solver before you see it, so there is always a way through.
+
+How to play:
+1. Tap a tube to pick it up, then tap another tube to pour into it.
+2. You can pour onto a matching top colour or into an empty tube, as long as there is space (each tube holds four layers).
+3. All touching layers of the top colour pour together, as many as fit.
+4. Use Undo to step back if you paint yourself into a corner.
+5. Finish when every tube is either empty or full of one colour.
+
+Controls: Tap or click tubes. Keyboard: 1–7 pick tubes, U or Backspace to undo, Esc to cancel.
+Scoring: Your score is the number of pours in your final solution (undone pours do not count). Lower is better, and the result shows the minimum possible for that puzzle.
+
+### Gem Swap
+URL: https://plaaaay.online/games/gem-swap/
+Category: Casual Games · Difficulty: Easy · Typical length: 3 min
+
+Gem Swap is a match-three puzzle on an eight-by-eight board of shapes. Swap two neighbouring gems to line up three or more of the same kind in a row or column, and they vanish; new gems drop in from above.
+
+You have 25 swaps. Gems falling into place can set off further matches, and those cascades are where the big scores come from.
+
+How to play:
+1. Tap a gem, then tap a neighbour above, below, left or right of it to swap them — or simply swipe a gem in a direction.
+2. A swap only counts if it makes a line of three or more; otherwise the gems slide back and no move is used.
+3. Matched gems disappear, the gems above fall, and new ones fill the gaps.
+4. If the board runs out of possible swaps it is reshuffled for you.
+5. The game ends when your 25 swaps are used up.
+
+Controls: Tap two neighbouring gems or swipe a gem. Keyboard: arrows to move, Space to select, then an arrow to swap.
+Scoring: Each cleared gem is worth 10 points, multiplied by the cascade step: gems cleared by the first match score 10 each, the next chain reaction 20 each, then 30, and so on. Higher is better.
+
+### Block Fit
+URL: https://plaaaay.online/games/block-fit/
+Category: Casual Games · Difficulty: Medium · Typical length: 3–6 min
+
+Block Fit is a placement puzzle on an eight-by-eight board. You are offered three pieces at a time; place each one somewhere on the board, and any row or column you fill completely is cleared.
+
+Pieces cannot be rotated, and once all three are placed you get a fresh set. The game ends when none of your remaining pieces will fit.
+
+How to play:
+1. Tap one of the three pieces under the board to select it.
+2. Tap a square on the board: a ghost shows where the piece would go (red if it does not fit). Tap the same spot again to place it. With a mouse, the ghost follows the pointer and one click places.
+3. Fill an entire row or column to clear it and free up space.
+4. When all three pieces are placed, three new ones appear.
+5. The game is over when no offered piece fits anywhere on the board.
+
+Controls: Tap a piece, then tap the board twice (once to preview, once to place). Mouse: hover and click. Keyboard: 1–3 pick a piece, arrows move it, Enter places.
+Scoring: Every square you place scores 1 point. Clearing lines adds 10 × lines² points in one go — 10 for one line, 40 for two at once, 90 for three. Higher is better.
+
+### Dice Five
+URL: https://plaaaay.online/games/dice-five/
+Category: Casual Games · Difficulty: Easy · Typical length: 5–8 min
+
+Dice Five is a solo dice game played over 13 turns. Each turn you roll five dice up to three times, keeping the ones you like, then write the result into one of 13 scoring boxes.
+
+Every box can only be used once, so part of the skill is deciding when to take a modest score and when to gamble on something better.
+
+How to play:
+1. Press Roll to throw all five dice.
+2. Tap any dice you want to keep — held dice turn yellow and will not be re-rolled.
+3. Roll again up to two more times, holding and releasing dice as you go.
+4. Pick a box on the scorecard; each one shows what your current dice would score there. You can take 0 in a box if nothing fits.
+5. After all 13 boxes are filled, your total is your final score.
+
+Controls: Tap dice to hold, tap Roll, tap a box to score. Keyboard: Space or R to roll, 1–5 to hold dice.
+Scoring: Ones to Sixes score the sum of that number. If those six boxes total 63 or more you get a 35-point bonus. Three and Four of a kind and Chance score the sum of all dice; Full house 25, Small straight (four in a row) 30, Large straight (five in a row) 40, Five of a kind 50. Higher is better.
+
+### Rock Paper Scissors
+URL: https://plaaaay.online/games/rps-mind/
+Category: Casual Games · Difficulty: Easy · Typical length: 2 min
+
+Rock Paper Scissors against a computer that pays attention. It records the moves you have made and looks for habits — what you tend to play after a particular move or pair of moves — then plays whatever beats your most likely next throw.
+
+It also throws in random picks now and then, so it is beatable. The first to ten points wins the match.
+
+How to play:
+1. Choose Rock, Paper or Scissors with the buttons or the R, P and S keys.
+2. Rock blunts Scissors, Scissors cut Paper, and Paper wraps Rock. Matching throws are a draw.
+3. After each throw you can see what the computer expected you to play.
+4. Keep going until either side reaches ten points.
+
+Controls: Tap or click a hand. Keyboard: R, P, S.
+Scoring: Your score is your points minus the computer’s points at the end of the match, so a 10–6 win scores +4 and a 7–10 loss scores −3. Higher is better.
+
+### Colour Mixer
+URL: https://plaaaay.online/games/color-mixer/
+Category: Casual Games · Difficulty: Medium · Typical length: 2–3 min
+
+Colour Mixer asks you to recreate a colour by eye. A target swatch sits next to your own mix, and three sliders — hue, saturation and lightness — let you tune your colour until the two look the same.
+
+When you lock in, the game measures how close you got using a colour-difference formula designed to follow human vision more closely than raw RGB numbers do.
+
+How to play:
+1. Study the target swatch on the left.
+2. Drag Hue to choose the basic colour (red, yellow, green, blue and so on).
+3. Drag Saturation to make it greyer or more vivid, and Lightness to make it darker or lighter.
+4. Press Lock in (or Enter) to score the round, then go on to the next colour.
+5. Play five colours in total.
+
+Controls: Drag the sliders. Keyboard: Tab to a slider, arrow keys to adjust, Enter to lock in.
+Scoring: Each round gives an accuracy from 0 to 100%, based on the CIE76 colour difference between your mix and the target (one point lost per unit of difference). Your score is the sum of the five rounds, out of 500. Higher is better.
+
+### Balloon Pop
+URL: https://plaaaay.online/games/balloon-pop/
+Category: Casual Games · Difficulty: Easy · Typical length: 1–3 min
+
+Balloon Pop fills the sky with balloons drifting upwards at different speeds. Tap them to pop them before they float away — but leave the dark, spiky thorn balloons alone.
+
+The balloons come faster and more often the longer you last, so the game always ends eventually.
+
+How to play:
+1. Tap or click a balloon to pop it.
+2. Smaller balloons are worth more points than big ones.
+3. Do not pop the black spiky thorn balloons: each one costs one of your three lives. Letting them float away is fine.
+4. If five ordinary balloons escape off the top, the game ends.
+5. The game also ends when you lose all three lives.
+
+Controls: Tap or click balloons.
+Scoring: Large balloons score 1 point, medium 2 and small 3. Your score is the total when the game ends. Higher is better.
+
+### Pattern Painter
+URL: https://plaaaay.online/games/pattern-painter/
+Category: Casual Games · Difficulty: Medium · Typical length: 3–5 min
+
+Pattern Painter shows you a small coloured grid and an empty canvas of the same size. Pick colours from the palette and paint the canvas until it matches the target, before the timer runs out.
+
+The grids grow from 3×3 to 6×6 over eight levels, and more colours join the palette as you go.
+
+How to play:
+1. Choose a colour from the palette under the canvas.
+2. Tap cells to paint them, or drag across several cells to paint a line.
+3. Press Check when you think your canvas matches. A perfect copy is checked automatically.
+4. If the timer runs out, whatever you have painted is checked.
+5. Score at least 50% on a level to carry on to the next one.
+
+Controls: Tap or drag to paint, tap a swatch to change colour. Keyboard: 1–5 choose a colour, Enter to check.
+Scoring: Each level is scored as the percentage of cells you painted correctly. Your score is the sum over all levels you play, so eight perfect levels make 800. Falling below 50% on a level ends the game. Higher is better.
+
+### Tile Pairs
+URL: https://plaaaay.online/games/tile-pairs/
+Category: Casual Games · Difficulty: Medium · Typical length: 3–6 min
+
+Tile Pairs is a layered matching solitaire. Thirty-six tiles are stacked in three layers, each marked with a shape. Remove them two at a time by matching identical tiles — but only tiles that are free can be picked.
+
+Every deal is built backwards from an empty table, so there is always at least one way to clear it. Choosing the wrong pair early can still leave you stuck, though.
+
+How to play:
+1. A tile is free when no tile sits on top of it and its left or right side is open. Blocked tiles look slightly darker.
+2. Tap a free tile to select it, then tap a free tile with exactly the same design to remove both.
+3. Filled shapes and outlined shapes with a centre dot are different designs.
+4. Clear all 36 tiles as quickly as you can.
+5. If no free matching pair is left, the game stops and you can see your result.
+
+Controls: Tap or click tiles.
+Scoring: If you clear the board, your score is the time taken in seconds. If you get stuck, each tile left adds a 30-second penalty to your time. Lower is better.
+
+## Arcade Games
+
+Arcade games are about rhythm and momentum: easy to start, hard to put down. Each one on PLAAAAY works with touch on phones and with the keyboard on desktop, and gets steadily faster the longer you survive.
+They are original designs inspired by classic arcade mechanics, steering, bouncing, dodging, stacking, rebuilt to feel smooth in a modern browser.
+
+### Snake Rush
+URL: https://plaaaay.online/games/snake-rush/
+Category: Arcade Games · Difficulty: Easy · Typical length: 2–5 min
+
+Snake Rush is the classic grid snake: steer a growing line around a walled board and eat the red fruit that appears one piece at a time.
+
+Every bite makes you one segment longer and nudges the pace up a little, so the board gets crowded just as things speed up.
+
+How to play:
+1. Press Play and wait for the short "Get ready" message.
+2. Steer with the arrow keys or WASD, swipe on the board, or tap the on-screen arrow pad.
+3. Guide the head onto the fruit to eat it and grow by one segment.
+4. Avoid the outer walls and your own body — touching either ends the run.
+
+Controls: Arrow keys or WASD, swipe on the board, or tap the arrow pad below it.
+Scoring: You score one point for every piece of fruit eaten. Higher is better, and your best run is saved on this device.
+
+### Brick Breaker
+URL: https://plaaaay.online/games/brick-breaker/
+Category: Arcade Games · Difficulty: Medium · Typical length: 3–5 min
+
+Brick Breaker is a paddle-and-ball game: keep the ball bouncing and chip away at a wall of coloured bricks until the screen is clear.
+
+Bricks with a white outline need two hits. Clear a wall and the next level arrives with more rows, tougher bricks, a faster ball and a slightly narrower paddle.
+
+How to play:
+1. Move the paddle by dragging on the playfield, moving the mouse, or holding the left and right arrow keys.
+2. Tap or press Space to launch the ball (it launches by itself after a couple of seconds).
+3. Return the ball with the paddle — where it lands on the paddle decides the bounce angle.
+4. Break every brick to move up a level. You have three balls in total.
+
+Controls: Drag on the playfield or move the mouse. Keyboard: left/right arrows or A/D, Space to launch.
+Scoring: Each hit on a brick scores 10 points, and clearing a level adds a bonus of 50 times the level number. Higher is better.
+
+### Sky Hopper
+URL: https://plaaaay.online/games/sky-hopper/
+Category: Arcade Games · Difficulty: Hard · Typical length: 1–3 min
+
+Sky Hopper puts you in charge of a little paper plane drifting past columns of cloud. Gravity is always pulling it down; each tap gives it a short lift.
+
+Slip through the gaps between the clouds without brushing them or touching the grass. The gaps get a touch narrower and the wind a touch quicker as you go.
+
+How to play:
+1. After "Get ready", tap the sky or press Space to take off.
+2. Each tap gives the plane a small upward hop; between taps it falls.
+3. Fly through the open gap in every cloud column.
+4. Touching a cloud or the ground ends the flight.
+
+Controls: Tap or click anywhere on the sky. Keyboard: Space, Up arrow or W.
+Scoring: You score one point for each cloud column you pass. Higher is better.
+
+### Comet Dodge
+URL: https://plaaaay.online/games/comet-dodge/
+Category: Arcade Games · Difficulty: Medium · Typical length: 1–3 min
+
+Comet Dodge drops you into a meteor shower with a small ship and three hull points. Comets of every size rain down from the top, faster and thicker the longer you last.
+
+Golden stars drift through the field too; fly into them for bonus points if you can do it safely.
+
+How to play:
+1. Drag anywhere on the screen — the ship moves with your finger, so it stays visible above it.
+2. On a keyboard, steer in all four directions with the arrow keys or WASD.
+3. Dodge the falling comets. Each hit costs one hull point and gives a moment of protection.
+4. Collect gold stars for extra points. The run ends after the third hit.
+
+Controls: Drag on the canvas. Keyboard: arrow keys or WASD.
+Scoring: Your score is whole seconds survived multiplied by 10, plus 25 points for every star collected. Higher is better.
+
+### Stack Tower
+URL: https://plaaaay.online/games/stack-tower/
+Category: Arcade Games · Difficulty: Easy · Typical length: 1–3 min
+
+Stack Tower is a one-button timing game. A block slides back and forth above your tower; tap to drop it and build upwards.
+
+Any part of the block that hangs over the edge is sliced off, so every sloppy drop leaves you a narrower block to work with. Line it up perfectly and you keep the full width.
+
+How to play:
+1. Watch the sliding block above the top of the tower.
+2. Tap anywhere, or press Space, to drop it.
+3. The overhanging part is cut away and falls; the rest becomes the new top.
+4. A drop within a few pixels counts as perfect and keeps the width.
+5. Miss the tower completely and the game ends.
+
+Controls: Tap or click anywhere. Keyboard: Space, Enter or Down arrow.
+Scoring: Your score is the number of blocks stacked on the base. Higher is better.
+
+### Star Blaster
+URL: https://plaaaay.online/games/star-blaster/
+Category: Arcade Games · Difficulty: Medium · Typical length: 3–5 min
+
+Star Blaster is a vertical space shooter. Your ship fires on its own; your job is to steer it into good firing positions while staying out of the way of enemy craft and their shots.
+
+Enemies arrive in waves with different flight patterns — a swaying formation that sends divers at you, snaking streams, and sweeping V shapes. Each new wave is a little quicker and more aggressive.
+
+How to play:
+1. Drag anywhere on the screen to move the ship (it follows your finger with an offset), or use the arrow keys.
+2. Your cannon fires automatically — line up beneath enemies to hit them.
+3. Dodge pink enemy shots and diving enemies. Each hit costs one of three lives.
+4. Purple enemies take two hits. Clear every enemy to bring in the next wave.
+
+Controls: Drag on the canvas. Keyboard: arrow keys or WASD. Firing is automatic.
+Scoring: Enemies are worth 10 points (20 for the two-hit purple ones), and getting through a wave adds 25 times the wave number. Higher is better.
+
+### Dash Jump
+URL: https://plaaaay.online/games/dash-jump/
+Category: Arcade Games · Difficulty: Medium · Typical length: 1–3 min
+
+Dash Jump is a side-scrolling runner. Your little runner sprints forward on its own over blocks, spikes and gaps in the ground, and all you control is the jump.
+
+The pace builds steadily, so obstacles that felt generous at the start arrive much faster later on.
+
+How to play:
+1. Tap the screen or press Space to jump.
+2. Keep holding for a higher, longer jump; let go early for a short hop.
+3. Tap again in mid-air for one extra jump — handy for rescuing a mistimed leap.
+4. Clear blocks, spikes and gaps. Hitting an obstacle or falling into a gap ends the run.
+
+Controls: Tap or click (hold for higher). Keyboard: Space, Up arrow or W.
+Scoring: Your score is the distance you cover in metres (30 pixels of track per metre). Higher is better.
+
+### Paddle Duel
+URL: https://plaaaay.online/games/paddle-duel/
+Category: Arcade Games · Difficulty: Medium · Typical length: 2–4 min
+
+Paddle Duel is a quick table-tennis-style match against the computer. You defend the bottom edge with the yellow paddle; the computer guards the top.
+
+The computer is good but not perfect: it reacts a fraction late, its aim wobbles, and it has a top speed. Fast, sharply angled shots are how you get past it.
+
+How to play:
+1. Move your paddle by dragging on the table, moving the mouse, or holding the left and right arrow keys.
+2. Return the ball when it comes towards you; where it meets the paddle sets the angle.
+3. Get the ball past the computer's paddle to win a point.
+4. The first player to 7 points wins the match.
+
+Controls: Drag on the table or move the mouse. Keyboard: left/right arrows or A/D.
+Scoring: Your score is your points minus the computer's points at the end of the match, so a 7–3 win scores +4. Higher is better.
+
+### Catch Cascade
+URL: https://plaaaay.online/games/catch-cascade/
+Category: Arcade Games · Difficulty: Easy · Typical length: 1–3 min
+
+Catch Cascade is a falling-objects game with a basket. Round fruit tumbles from the top of the orchard, mixed in with dark spiky balls you definitely do not want.
+
+Catch the good stuff, let the spikes fall past, and keep going as the shower grows faster and busier.
+
+How to play:
+1. Move the basket by dragging, moving the mouse, or holding the left and right arrow keys.
+2. Catch apples, lemons and small pink plums in the basket.
+3. Let the black spiky balls fall to the ground — catching one counts against you.
+4. The game ends when you have missed 3 pieces of fruit or caught 3 spiky balls.
+
+Controls: Drag on the canvas or move the mouse. Keyboard: left/right arrows or A/D.
+Scoring: Apples and lemons are worth 10 points and the smaller plums 15. Higher is better.
+
+### Lane Racer
+URL: https://plaaaay.online/games/lane-racer/
+Category: Arcade Games · Difficulty: Medium · Typical length: 1–3 min
+
+Lane Racer is a top-down driving game on a three-lane road. Your red car keeps accelerating, and slower traffic fills the lanes ahead in rows of one or two cars.
+
+There is always at least one open lane in every row, with enough room to switch into it — but as the speed climbs, you get less and less time to spot it.
+
+How to play:
+1. Tap the left half of the road to move one lane left, or the right half to move one lane right.
+2. On a keyboard, use the left and right arrow keys (or A and D).
+3. Weave through the gaps in each row of traffic.
+4. One collision ends the race.
+
+Controls: Tap the left or right half of the road. Keyboard: left/right arrows or A/D.
+Scoring: Your score is the distance driven in metres (25 pixels of road per metre). Higher is better.

@@ -1,0 +1,159 @@
+# PLAAAAY
+
+> PLAAAAY is a free browser games destination: 100 quick, original games across brain, puzzle, reaction, memory, number, word, logic, arcade and casual categories. No downloads, no sign-up — just open and play.
+
+PLAAAAY (spelled P-L-A-A-A-A-Y, with four A's) is a free website of 100 original single-player browser games. Every game runs entirely in the web browser on phones, tablets and computers. There are no downloads, no accounts and no registration; best scores are stored only in the player's own browser (localStorage). The site may be supported by clearly labelled advertising.
+
+## Key facts
+- Number of games: 100, across 10 categories
+- Price: free
+- Platform: any modern web browser (touch, mouse and keyboard)
+- Accounts: none; no personal data is collected by the games
+- Content: original game designs; puzzles and questions are generated and validated in code
+
+## Categories
+- [Brain Games](https://plaaaay.online/category/brain-games/): Focus, attention and quick thinking under a little pressure.
+- [Puzzle Games](https://plaaaay.online/category/puzzle-games/): Slide, rotate, flood and fit, take your time and solve it.
+- [Reaction Games](https://plaaaay.online/category/reaction-games/): Wait for it… tap! Reflex tests and timing challenges.
+- [Memory Games](https://plaaaay.online/category/memory-games/): Sequences, grids and pairs, how much can you hold on to?
+- [Number Games](https://plaaaay.online/category/number-games/): Mental maths sprints and number puzzles for quick minds.
+- [Word Games](https://plaaaay.online/category/word-games/): Anagrams, hidden words and letter puzzles to play anywhere.
+- [Logic Games](https://plaaaay.online/category/logic-games/): Outthink the computer or crack the grid with pure reasoning.
+- [Quick Challenges](https://plaaaay.online/category/quick-challenges/): One-minute blitzes for coffee breaks and queues.
+- [Casual Games](https://plaaaay.online/category/casual-games/): Relaxed sorting, matching and dice games to unwind with.
+- [Arcade Games](https://plaaaay.online/category/arcade-games/): Fast, bright action, dodge, blast, jump and stack.
+
+## Games
+### Brain Games
+- [Colour Clash](https://plaaaay.online/games/stroop-clash/): Colour words printed in the wrong ink: name the ink, not the word, as fast as you can for 60 seconds. (Medium, 1 min)
+- [Hue Hunt](https://plaaaay.online/games/hue-hunt/): Find the one tile that is a slightly different shade, as the grid grows and the difference fades. (Medium, 1 min)
+- [Mirror Mind](https://plaaaay.online/games/mirror-mind/): Two block shapes, one turned: decide whether it is simply rotated or secretly a mirror image. (Hard, 1 min)
+- [Dot Flash](https://plaaaay.online/games/dot-flash/): A cluster of dots flashes for under a second. Say how many there were before they fade from memory. (Medium, 1–2 min)
+- [Arrow Flanker](https://plaaaay.online/games/flanker-arrows/): Five arrows in a row, but only the middle one counts. Ignore its neighbours and answer fast. (Easy, 1–2 min)
+- [Number Hunt](https://plaaaay.online/games/schulte-sprint/): Tap the numbers 1 to 25 in order on a shuffled five by five grid, racing your best time. (Easy, 1 min)
+- [N-Back Focus](https://plaaaay.online/games/n-back/): Letters arrive one by one. Spot each one that matches the letter shown two steps earlier. (Hard, 2 min)
+- [Rule Switch](https://plaaaay.online/games/rule-switch/): Blue cards ask odd or even, orange cards ask low or high. Keep up as the rule flips without warning. (Medium, 1 min)
+- [Spot the Change](https://plaaaay.online/games/spot-the-change/): A grid of shapes blinks away and returns with one shape or colour altered. Find the change. (Medium, 2–4 min)
+- [Bigger Crowd](https://plaaaay.online/games/bigger-crowd/): Two crowds of dots flash side by side. Too quick to count, so trust your eye and pick the bigger one. (Easy, 1 min)
+
+### Puzzle Games
+- [Slide 15](https://plaaaay.online/games/slide-15/): Slide fifteen numbered tiles around a single gap until they line up in order from 1 to 15. (Medium, 3–5 min)
+- [Lights Off](https://plaaaay.online/games/lights-off/): Every press flips a lamp and its neighbours. Darken the whole panel across three boards in as few presses as you can. (Medium, 2–4 min)
+- [Double Up](https://plaaaay.online/games/double-up/): Swipe matching number tiles together so they merge and double, and keep the board clear long enough to reach 2048. (Medium, 5–10 min)
+- [Pipe Flow](https://plaaaay.online/games/pipe-flow/): Rotate pipe tiles so water from the source reaches every square, first on a 5x5 grid and then on a 6x6. (Medium, 2–4 min)
+- [Pixel Logic](https://plaaaay.online/games/pixel-logic/): Use the number clues on every row and column to work out which squares to fill and reveal a hidden pattern. (Medium, 3–6 min)
+- [Mini Sudoku](https://plaaaay.online/games/sudoku-mini/): A bite-sized six-by-six sudoku: place 1 to 6 once in every row, column and box. Each puzzle has exactly one answer. (Medium, 3–6 min)
+- [Colour Flood](https://plaaaay.online/games/flood-fill/): Change the colour of your growing patch to swallow its neighbours, and flood the whole board within 22 moves. (Easy, 2 min)
+- [Tower Shift](https://plaaaay.online/games/tower-hanoi/): Move a tower of five discs to the far peg, one disc at a time, never placing a larger disc on a smaller one. (Easy, 2–3 min)
+- [Peg Jump](https://plaaaay.online/games/peg-jump/): Jump pegs over each other on a triangle of fifteen holes and try to finish with just one peg left standing. (Medium, 2–3 min)
+- [Pattern Swap](https://plaaaay.online/games/swap-puzzle/): A freshly generated picture is cut into sixteen tiles and shuffled. Swap pairs of tiles until the image is whole. (Easy, 2–3 min)
+
+### Reaction Games
+- [Reaction Time](https://plaaaay.online/games/reaction-time/): Wait for the pad to turn green, then tap as fast as you can. Five attempts, one average in milliseconds. (Easy, 1 min)
+- [Aim Trainer](https://plaaaay.online/games/aim-trainer/): Hit 25 targets that pop up around the arena and slowly shrink. Every missed click adds a time penalty. (Medium, 1 min)
+- [Whack-a-Blob](https://plaaaay.online/games/whack-a-blob/): Bop the friendly blobs as they pop out of nine holes, but leave the spiky grumps alone. 45 seconds on the clock. (Easy, 1 min)
+- [Go / No-Go](https://plaaaay.online/games/go-no-go/): Tap quickly for a green circle and hold back for a red square. Forty trials reward both speed and restraint. (Medium, 1–2 min)
+- [Tap Frenzy](https://plaaaay.online/games/tap-frenzy/): How many times can you tap the pad in ten seconds? The clock starts on your first tap, so get ready first. (Easy, 1 min)
+- [Choice Reflex](https://plaaaay.online/games/choice-reflex/): An arrow points left or right at a random moment. Hit the matching side fast, because wrong answers cost time. (Medium, 1 min)
+- [Stop the Light](https://plaaaay.online/games/stop-the-light/): A light races around a ring of lamps. Stop it on the marked lamp, and watch it speed up after every hit. (Medium, 1–3 min)
+- [Perfect Timer](https://plaaaay.online/games/perfect-second/): Stop the clock exactly on target after the stopwatch fades away. Five rounds test your inner sense of time. (Medium, 1–2 min)
+- [Tile Dash](https://plaaaay.online/games/tile-dash/): Dark tiles stream down four lanes. Tap every one before it slips away and never touch a white cell. (Hard, 1–3 min)
+- [Edge Flash](https://plaaaay.online/games/edge-flash/): Keep your eyes on the centre while a dot flashes at the edge. Point to where it was as the flashes get shorter. (Medium, 1–3 min)
+
+### Memory Games
+- [Echo Pads](https://plaaaay.online/games/echo-pads/): Four coloured pads light up in a growing sequence. Repeat it step for step, and one slip ends the run. (Medium, 1–3 min)
+- [Pair Flip](https://plaaaay.online/games/pair-flip/): Turn over cards two at a time to find all eight matching pairs in as few moves as possible. (Easy, 1–3 min)
+- [Grid Recall](https://plaaaay.online/games/grid-recall/): Cells light up for a moment and go dark. Tap every one that was lit as the pattern keeps growing. (Medium, 2–4 min)
+- [Digit Span](https://plaaaay.online/games/digit-span/): Digits flash one at a time. Type them back in order and see how long a string you can hold. (Medium, 2–4 min)
+- [Reverse Span](https://plaaaay.online/games/reverse-span/): Squares light up in order on a small grid. Tap them back from last to first as the sequence grows. (Hard, 2–3 min)
+- [Word Vault](https://plaaaay.online/games/word-vault/): Everyday words appear one by one. Say whether each is new or has already come up in this run. (Medium, 2–5 min)
+- [What's Missing?](https://plaaaay.online/games/missing-piece/): Study a set of coloured shapes, then spot which one vanished when the set comes back shuffled. (Easy, 2 min)
+- [Path Recall](https://plaaaay.online/games/path-recall/): Watch a route snake across a grid square by square, then retrace it in order from memory. (Medium, 2–4 min)
+- [Hidden Numbers](https://plaaaay.online/games/hidden-numbers/): Memorise where the numbers sit, tap 1 to hide the rest, then find them all in order from memory. (Hard, 2–4 min)
+- [Symbol Spots](https://plaaaay.online/games/position-recall/): Symbols sit on a grid for a few seconds, then hide. Point to where each one was, one at a time. (Medium, 2–4 min)
+
+### Number Games
+- [Quick Sums](https://plaaaay.online/games/quick-sums/): Key in the answers to as many sums as you can in 60 seconds, from easy additions up to two-digit tricks. (Easy, 1 min)
+- [Times Table Dash](https://plaaaay.online/games/times-table-dash/): Pick the right product from four close options and build a streak multiplier across the 2 to 12 tables. (Easy, 1 min)
+- [Sum Pairs](https://plaaaay.online/games/sum-pairs/): Tap two numbers that add up to the target and clear the whole grid before bigger boards arrive. (Easy, 1–2 min)
+- [Sequence Sleuth](https://plaaaay.online/games/sequence-sleuth/): Crack the hidden rule behind twelve number sequences and choose the term that comes next. (Medium, 2–3 min)
+- [Bigger Value](https://plaaaay.online/games/bigger-value/): Two calculations, one tap: pick the larger of sums, products, percentages and fractions against the clock. (Medium, 1 min)
+- [Make the Target](https://plaaaay.online/games/make-target/): Combine four numbers with plus, minus, times and divide to hit the target, as many times as you can in three minutes. (Hard, 3 min)
+- [Missing Operator](https://plaaaay.online/games/missing-operator/): Fill the gap in each equation with the one sign that makes it true, then tackle two gaps at once. (Medium, 1 min)
+- [Prime Time](https://plaaaay.online/games/prime-time/): Prime or not prime? Judge each number in a flash as the range stretches from 30 all the way to 200. (Medium, 1 min)
+- [Estimate It](https://plaaaay.online/games/estimate-it/): Round smartly and choose the closest estimate to each awkward calculation with only five seconds to decide. (Medium, 2 min)
+- [Balance the Scale](https://plaaaay.online/games/balance-the-scale/): Read the weights on a level balance and work out what each mystery box x must weigh to keep it steady. (Medium, 2 min)
+
+### Word Games
+- [Anagram Dash](https://plaaaay.online/games/anagram-dash/): Unscramble jumbled letters into words against a 90-second clock, from four letters up to seven. (Medium, 2 min)
+- [Mystery Word](https://plaaaay.online/games/mystery-word/): Guess the hidden word one letter at a time from a category clue, with six misses allowed per word. (Easy, 2–5 min)
+- [Word Search](https://plaaaay.online/games/word-search/): Find six themed words hidden across, down and diagonally in an 8 by 8 letter grid, as fast as you can. (Easy, 1–3 min)
+- [Type Sprint](https://plaaaay.online/games/type-sprint/): Type a stream of everyday words for one minute and see your typing speed in words per minute. (Medium, 1 min)
+- [Vowel Void](https://plaaaay.online/games/vowel-void/): Every vowel has vanished from the word. Use the consonants and a category clue to pick the right one. (Easy, 1 min)
+- [Five Letter Hunt](https://plaaaay.online/games/five-letter-hunt/): Track down a hidden five-letter word in six guesses using green, yellow and grey letter clues. (Medium, 2–4 min)
+- [Synonym Snap](https://plaaaay.online/games/word-match/): Match each word with the option that means the same thing, as many times as you can in 60 seconds. (Easy, 1 min)
+- [Odd Word Out](https://plaaaay.online/games/odd-word-out/): Four words, three with something in common. Spot the one that does not belong across 12 sets. (Easy, 2–3 min)
+- [Letter Builder](https://plaaaay.online/games/letter-builder/): Make as many words as you can from seven letters in two minutes. Longer words earn far more points. (Medium, 2 min)
+- [Spell Check](https://plaaaay.online/games/spell-check/): Is the word spelt correctly or does it hide a common slip? Judge as many as you can in 45 seconds. (Medium, 1 min)
+
+### Logic Games
+- [Tic-Tac-Toe](https://plaaaay.online/games/tic-tac-toe/): Play a five-game match of noughts and crosses against a computer that grows sharper with every game. (Easy, 2–3 min)
+- [Four in a Row](https://plaaaay.online/games/four-in-a-row/): Drop discs into a seven-column grid and line up four before the computer does, across, down or diagonally. (Hard, 3–5 min)
+- [Code Crack](https://plaaaay.online/games/code-crack/): Deduce a secret code of four colours from six using clue pins after each guess. You have ten tries to crack it. (Medium, 3–5 min)
+- [Mine Field](https://plaaaay.online/games/mine-field/): Uncover every safe square on a 9x9 field using number clues, and flag the ten hidden mines without setting one off. (Medium, 2–5 min)
+- [Nim Duel](https://plaaaay.online/games/nim-duel/): Take sticks from one heap at a time and aim to grab the very last one in a best-of-three duel with the computer. (Medium, 2–3 min)
+- [Flip It](https://plaaaay.online/games/flip-it/): Trap the computer’s discs between yours to flip them on a compact 6x6 board, and finish holding the most. (Medium, 3–5 min)
+- [Binary Grid](https://plaaaay.online/games/binary-grid/): Fill a 6x6 grid with 0s and 1s: no three in a line, three of each per row and column, and no repeated lines. (Medium, 3–6 min)
+- [Queens Quest](https://plaaaay.online/games/queens-quest/): Place queens on 5x5, 6x6 and 8x8 boards so that no two of them share a row, column or diagonal. (Medium, 3–6 min)
+- [Dots & Boxes](https://plaaaay.online/games/dots-and-boxes/): Take turns drawing lines between dots and claim a box whenever you close its fourth side. Outscore the computer. (Medium, 3–4 min)
+- [Knight's Tour](https://plaaaay.online/games/knight-tour/): Guide a chess knight around a 5x5 board in L-shaped jumps and try to land on all 25 squares exactly once. (Medium, 2–3 min)
+
+### Quick Challenges
+- [True or False Blitz](https://plaaaay.online/games/true-false-blitz/): Judge quick sums like 7 × 8 = 54 as true or false. Sixty seconds, with bonus points for a long streak. (Easy, 1 min)
+- [Higher or Lower](https://plaaaay.online/games/higher-lower/): Guess whether the next card beats the one on the table. Matching values are a push; one wrong call ends it. (Easy, 1–3 min)
+- [Swipe Direction](https://plaaaay.online/games/swipe-direction/): Swipe the way the arrow points, unless it turns coral red, then go the opposite way. Thirty frantic seconds. (Medium, 1 min)
+- [Clock Reader](https://plaaaay.online/games/clock-read/): Read the analogue clock and pick the right time from four choices, from whole hours down to the exact minute. (Easy, 1 min)
+- [Same or Different](https://plaaaay.online/games/same-or-different/): Compare two rows of shapes and decide in a flash whether they match exactly. The rows grow as you score. (Medium, 1 min)
+- [Shape Sorter](https://plaaaay.online/games/shape-sorter/): Send round shapes one way and angular shapes the other. Every ten points the rule flips, so stay alert. (Medium, 1 min)
+- [Star Count](https://plaaaay.online/games/star-count/): A grid of shapes flashes up for two seconds. How many stars did you see? Ten rounds, bigger grids each time. (Medium, 1–2 min)
+- [Colour Namer](https://plaaaay.online/games/color-namer/): Name the colour of the swatch from four options. Later rounds print the labels in misleading colours. (Easy, 1 min)
+- [Pie Compare](https://plaaaay.online/games/pie-compare/): Two pie charts, one bigger slice. Tap the larger fraction as the difference between them keeps shrinking. (Medium, 1 min)
+- [Even or Odd](https://plaaaay.online/games/even-odd-dash/): Numbers drop towards the line. Call each one even or odd before it lands as they grow longer and faster. (Easy, 1–2 min)
+
+### Casual Games
+- [Tile Collapse](https://plaaaay.online/games/tile-collapse/): Tap clusters of matching tiles to clear them, and set up huge groups for big points before the board locks up. (Easy, 3–5 min)
+- [Tube Sort](https://plaaaay.online/games/tube-sort/): Pour coloured layers between tubes until each one holds a single colour, in as few pours as you can manage. (Medium, 2–5 min)
+- [Gem Swap](https://plaaaay.online/games/gem-swap/): Swap neighbouring gems to line up three or more, chaining cascades for a high score within 25 moves. (Easy, 3 min)
+- [Block Fit](https://plaaaay.online/games/block-fit/): Place blocky pieces on an eight-by-eight board and fill whole rows or columns to clear space for the next set. (Medium, 3–6 min)
+- [Dice Five](https://plaaaay.online/games/dice-five/): Roll five dice up to three times a turn and fill a 13-box scorecard with straights, full houses and more. (Easy, 5–8 min)
+- [Rock Paper Scissors](https://plaaaay.online/games/rps-mind/): Play rock, paper, scissors against a computer that learns your habits. Stay unpredictable and reach ten first. (Easy, 2 min)
+- [Colour Mixer](https://plaaaay.online/games/color-mixer/): Recreate a target colour with hue, saturation and lightness sliders, scored on how close your eye can get. (Medium, 2–3 min)
+- [Balloon Pop](https://plaaaay.online/games/balloon-pop/): Pop rising balloons before they drift away, but steer clear of the spiky thorn balloons that cost you a life. (Easy, 1–3 min)
+- [Pattern Painter](https://plaaaay.online/games/pattern-painter/): Copy a coloured pattern cell by cell against the clock as the grid grows from three by three to six by six. (Medium, 3–5 min)
+- [Tile Pairs](https://plaaaay.online/games/tile-pairs/): Clear a three-layer stack of shape tiles by matching free pairs, choosing carefully so nothing gets trapped. (Medium, 3–6 min)
+
+### Arcade Games
+- [Snake Rush](https://plaaaay.online/games/snake-rush/): Steer a growing snake around a walled grid, eat fruit to get longer and avoid crashing into walls or yourself. (Easy, 2–5 min)
+- [Brick Breaker](https://plaaaay.online/games/brick-breaker/): Bounce a ball off your paddle to smash rows of coloured bricks, with tougher walls and faster balls each level. (Medium, 3–5 min)
+- [Sky Hopper](https://plaaaay.online/games/sky-hopper/): Tap to lift a little paper plane through the gaps in drifting cloud columns without touching the clouds or grass. (Hard, 1–3 min)
+- [Comet Dodge](https://plaaaay.online/games/comet-dodge/): Fly a small ship through a thickening meteor shower, collect gold stars and survive as long as three hull points last. (Medium, 1–3 min)
+- [Stack Tower](https://plaaaay.online/games/stack-tower/): Drop sliding blocks onto a growing tower; any overhang is sliced off, so precise timing keeps your tower wide. (Easy, 1–3 min)
+- [Star Blaster](https://plaaaay.online/games/star-blaster/): Pilot an auto-firing ship through waves of enemy formations, dodging their shots and divers with three lives. (Medium, 3–5 min)
+- [Dash Jump](https://plaaaay.online/games/dash-jump/): Leap over blocks, spikes and gaps in an endless side-scrolling run that keeps getting faster. Hold for a higher jump. (Medium, 1–3 min)
+- [Paddle Duel](https://plaaaay.online/games/paddle-duel/): A table-tennis-style match against a quick but beatable computer opponent. First to seven points wins the duel. (Medium, 2–4 min)
+- [Catch Cascade](https://plaaaay.online/games/catch-cascade/): Slide a basket to catch falling fruit while letting the spiky balls drop past, as the shower speeds up over time. (Easy, 1–3 min)
+- [Lane Racer](https://plaaaay.online/games/lane-racer/): Switch between three lanes to weave through rows of slower traffic while your car keeps accelerating down the road. (Medium, 1–3 min)
+
+## Guides
+- [Free brain games you can play online right now](https://plaaaay.online/guides/free-brain-games-online/): Attention, memory, maths and logic challenges sorted by what they ask of you.
+- [Memory games you can play in your browser](https://plaaaay.online/guides/memory-games-in-your-browser/): Sequences, pairs, grids and numbers, with tips that actually help.
+- [Online reaction time tests and reflex challenges](https://plaaaay.online/guides/online-reaction-time-tests/): Pure speed, speed with a decision, and precise timing.
+- [Quick number puzzles for a mental maths break](https://plaaaay.online/guides/quick-number-puzzles/): Sprints, sequences and puzzles that keep your number sense sharp.
+- [Fun games you can play without downloading anything](https://plaaaay.online/guides/games-without-downloads/): Why browser games are instant, and the best ones to try first.
+- [Short games for a quick break](https://plaaaay.online/guides/short-games-for-a-quick-break/): One-to-three-minute games with a clear end.
+
+## Optional
+- [Full game descriptions and rules](https://plaaaay.online/llms-full.txt)
+- [About](https://plaaaay.online/about/)
+- [Privacy Policy](https://plaaaay.online/privacy/)
+- [Terms and Conditions](https://plaaaay.online/terms/)
