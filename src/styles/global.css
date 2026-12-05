@@ -379,11 +379,28 @@ code {
   display: none;
 }
 .mobile-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 51;
   border-top: var(--bw) solid var(--ink);
   background: var(--paper);
   max-height: calc(100vh - var(--hdr-h));
+  max-height: calc(100dvh - var(--hdr-h));
+  overflow-x: hidden;
   overflow-y: auto;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
   padding: var(--s4) 0 var(--s6);
+}
+.mobile-menu[hidden] {
+  display: none !important;
+}
+.hdr-menu-btn {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 .mobile-menu .hdr-search {
   width: 100%;
